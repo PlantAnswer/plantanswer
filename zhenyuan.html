@@ -416,12 +416,13 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:70;opa
 .svc .head .latin-title{font-size:clamp(40px,5.4vw,64px);color:var(--brass)}
 .svc .head h2{font-size:clamp(24px,2.8vw,32px);letter-spacing:.1em;margin-top:6px}
 .svc .head p.sub{color:var(--ink-2);max-width:32em;margin-top:14px;font-size:15px}
-.svc-nav{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--brass);border-left:1px solid var(--rule);margin-top:clamp(28px,4vw,44px)}
+.svc-nav{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-top:1px solid var(--brass);border-left:1px solid var(--rule);margin-top:clamp(28px,4vw,44px)}
 .svc-nav a{display:grid;gap:6px;padding:20px 18px;border-right:1px solid var(--rule);border-bottom:1px solid var(--rule);text-decoration:none;min-width:0;transition:background .3s}
 .svc-nav a:hover{background:var(--oat)}
 .svc-nav b{font-family:var(--serif);font-weight:500;font-size:17px;letter-spacing:.12em}
 .svc-nav small{font-size:13px;color:var(--ink-2);line-height:1.7}
 .svc-nav .latin-title{font-size:18px;color:var(--brass)}
+@media (max-width:1100px){.svc-nav{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media (max-width:900px){.svc-nav{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .blk{padding-top:clamp(64px,9vw,112px);scroll-margin-top:calc(72px + env(safe-area-inset-top,0px))}
 .blk > .bh{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:24px 64px;align-items:end;padding-bottom:22px;border-bottom:1px solid var(--brass);margin-bottom:clamp(28px,4vw,44px)}
@@ -875,6 +876,7 @@ footer .copybtn{color:var(--paper);border-color:rgba(248,243,235,.6)}
         <a href="#corporate"><span class="latin-title">Corporate</span><b>企業送禮</b><small>大量訂購、客製卡片，歡迎私訊</small></a>
         <a href="#shipping"><span class="latin-title">Delivery</span><b>運送與退換</b><small>運費、出貨、鑑賞期</small></a>
         <a href="https://claude.ai/artifact/UEB4wJ4kH7ML7rpykBZ3qy" target="_blank" rel="noopener"><span class="latin-title">Acupoints</span><b>十四經穴位圖譜 ↗</b><small>361 穴定位圖、全身經絡圖</small></a>
+        <a href="maizhen.html"><span class="latin-title">Pulse</span><b>中醫把脈圖解</b><small>寸關尺、二十八種脈象</small></a>
       </nav>
 
       <section class="blk" id="book">
