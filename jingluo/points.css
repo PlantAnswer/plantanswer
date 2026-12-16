@@ -76,6 +76,9 @@ main{max-width:1500px;margin:auto;padding:clamp(28px,5vh,60px) var(--pad) 18vh}
 footer{margin-top:clamp(50px,8vh,80px);padding-top:20px;border-top:1px solid var(--rule);display:grid;gap:10px;font-size:13.5px;line-height:1.8;color:var(--muted);max-width:60em}
 footer b{color:var(--text);font-weight:600}
 
+.headnav{display:flex;align-items:center;gap:clamp(14px,2vw,30px)}
+.home{display:flex;align-items:center;gap:6px;font-size:15px;letter-spacing:.07em;color:var(--text);text-decoration:none}
+.home svg{width:20px;height:20px}.home:hover{color:var(--red)}
 @media(max-width:1230px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:960px){
  .brand{gap:10px}.brand img{width:36px}.seal{font-size:10px}.h1{font-size:22px}
@@ -96,6 +99,7 @@ footer b{color:var(--text);font-weight:600}
  .point{padding:14px 13px 13px}.point h3{font-size:23px;letter-spacing:.08em}.where{font-size:13.5px}
  .way{font-size:14px}.way i{margin:0 5px}
 }
+@media(max-width:480px){.home span{display:none}.headnav{gap:10px}}
 @media(max-width:370px){.seal{display:none}.back span{font-size:13px}.grid{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 @media print{

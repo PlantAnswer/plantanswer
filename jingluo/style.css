@@ -270,3 +270,11 @@ body:has(#cast[open]){overflow:hidden}
 @media(max-width:400px){#pointsLink .pl span{display:none}}
 @media(max-height:520px) and (orientation:landscape){body.focused #pointsLink{height:30px}}
 #pointsLink .pl{font-weight:inherit}
+
+/* 回植物有解首頁 */
+#homeLink{display:flex;align-items:center;gap:6px;height:44px;font-size:15px;letter-spacing:.07em;color:var(--text);text-decoration:none;white-space:nowrap;transition:color .2s}
+#homeLink svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.65;stroke-linejoin:round;stroke-linecap:round}
+#homeLink:hover{color:var(--red)}
+@media(max-width:640px){#homeLink{font-size:14px;gap:4px}#homeLink svg{width:18px}}
+@media(max-width:480px){#homeLink span{display:none}#homeLink{width:30px;justify-content:center}}
+@media(max-width:480px){h1{white-space:nowrap}#guide svg{display:none}.headtools{gap:7px}.brand{gap:6px}}
