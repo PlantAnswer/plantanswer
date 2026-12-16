@@ -16,7 +16,7 @@ function chip(label,value,key,extra=''){
  return `<button type="button" data-key="${key}" data-value="${esc(value)}" aria-pressed="${state[key]===value}"${extra}>${label}</button>`;
 }
 $('#regions').innerHTML=chip('全部','','region')+REGIONS.map(r=>chip(r,r,'region')).join('');
-$('#channels').innerHTML=chip('全部','','channel')+POINTS.map(a=>chip(`<i style="background:${a.ink}"></i>${a.name.slice(-2)}<small>${a.id}</small>`,a.id,'channel',` title="${a.name}"`)).join('');
+$('#channels').innerHTML=chip('全部','','channel')+POINTS.map(a=>chip(`<i style="background:${a.ink}"></i>${a.name.replace(/^[手足][太少][陰陽]|^[手足]陽明|^[手足]厥陰/,'')}<small>${a.id}</small>`,a.id,'channel',` title="${a.name}"`)).join('');
 
 document.querySelectorAll('.chips').forEach(box=>box.addEventListener('click',e=>{
  const b=e.target.closest('button');if(!b)return;
@@ -28,7 +28,7 @@ function match(a,p){
  if(state.region&&p.region!==state.region)return false;
  if(state.channel&&a.id!==state.channel)return false;
  const q=norm(state.q);if(!q)return true;
- const hay=norm([p.code,p.title,p.where,p.region,p.tags.join(' '),a.name,a.name.slice(-2),a.id,a.en].join(' '));
+ const hay=norm([p.code,p.title,p.where,p.region,p.tags.join(' '),a.name,a.id,a.en].join(' '));
  return q.split(/[,，、]/).filter(Boolean).every(t=>hay.includes(t));
 }
 
