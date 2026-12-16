@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>經絡有解｜十二經脈 · 植物有解</title>
+<meta name="description" content="轉動立體人體，從指尖到足底，跟著光點認識十二經脈的體表循行與六十個代表穴位。">
+<meta name="theme-color" content="#f8f6ee">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="preload" href="form.bin?v=3" as="fetch" crossorigin>
+<link rel="preload" href="serif.woff2?v=3" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=4">
+<script>const bodyData=fetch('form.bin?v=3').then(r=>{if(!r.ok)throw Error('model');return r.arrayBuffer()});
+const textureData=new Promise((resolve,reject)=>{
+ const im=new Image();
+ im.onload=()=>{try{
+  const c=document.createElement('canvas');c.width=c.height=2048;
+  const g=c.getContext('2d');g.drawImage(im,0,0);
+  const rgba=g.getImageData(0,0,c.width,c.height);c.width=c.height=1;
+  resolve(new Uint32Array(rgba.data.buffer));
+ }catch(err){reject(err)}};
+ im.onerror=reject;im.src='pigment.webp';
+});</script>
+<script src="tracks.js?v=3" defer></script><script src="channels.js?v=4" defer></script><script src="sculpture.js?v=3" defer></script><script src="atlas.js?v=3" defer></script>
+</head>
+<body>
+<svg class="sprites" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
+<symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6Q7 2 2 5v14q5-3 10 0 5-3 10 0V5q-5-3-10 1v13"/></symbol>
+<symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 16v-5M12 7.5v.5"/></symbol>
+<symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+<symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+<symbol id="i-home" viewBox="0 0 24 24"><circle cx="12" cy="12" r="7.4"/><circle cx="12" cy="12" r="2.2"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3"/></symbol>
+<symbol id="i-focus" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5M9 20H4v-5"/></symbol>
+<symbol id="i-exit" viewBox="0 0 24 24"><path d="M9 4v5H4m16 0h-5V4m0 16v-5h5M4 15h5v5"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h1m4 0h11M4 12h1m4 0h11M4 18h1m4 0h11" stroke-width="2"/></symbol>
+<symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+<symbol id="i-turn" viewBox="0 0 24 24"><ellipse cx="12" cy="12" rx="10.4" ry="4.7"/><ellipse cx="12" cy="12" rx="4.7" ry="10.4" transform="rotate(25 12 12)"/></symbol>
+<symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4.6q0-1 1.15-.41l12 7.1q1 .63.02 1.33L8 19.8q-1 .51-1-.5Z" fill="currentColor" stroke="none"/></symbol>
+<symbol id="i-pause" viewBox="0 0 24 24"><path d="M6 5h4v14H6zM14 5h4v14h-4z" fill="currentColor" stroke="none"/></symbol>
+<symbol id="i-repeat" viewBox="0 0 24 24"><path d="M12 9a3 3 0 1 1-3 3 6 6 0 1 1 6 6h-4a8.3 8.3 0 1 1 9.3-6"/></symbol>
+<symbol id="i-circle" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.7"/><circle cx="12" cy="12" r="4.6"/></symbol>
+<symbol id="i-tag" viewBox="0 0 24 24"><circle cx="5" cy="17" r="2.5"/><path d="m7 15 7-7h7M14 12h6"/></symbol>
+<symbol id="i-all" viewBox="0 0 24 24"><path d="m2 8 10-5 10 5-10 5zM3 12l9 4.5 9-4.5M3 16l9 4.5 9-4.5"/></symbol>
+<symbol id="i-zoom" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="M10 7v6m-3-3h6m2.3 5.3L21 21"/></symbol>
+<symbol id="i-next" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M4 5v14l12-7zM17 5h2v14h-2z"/></symbol>
+<symbol id="i-hand" viewBox="0 0 24 24"><path d="M6 12V7a1.5 1.5 0 0 1 3 0v5-8a1.5 1.5 0 0 1 3 0v8-7a1.5 1.5 0 0 1 3 0v7-4a1.5 1.5 0 0 1 3 0v7c0 8-8 9-12 3l-3-4q-1-3 1.8-2l2.1 2"/></symbol>
+</defs></svg>
+<div id="app">
+<header>
+ <div class="brand"><img src="mark.svg" width="44" height="44" alt=""><h1>經絡有解</h1><i class="seal">循氣<br>識身</i><span class="byline">植物有解</span></div>
+ <div class="headtools">
+  <a id="pointsLink" href="points.html"><svg><use href="#i-circle"/></svg><b class="pl">穴位<span>總覽</span></b></a>
+  <button id="guide"><svg><use href="#i-book"/></svg>圖譜說明</button>
+  <button id="focus" aria-label="專注模式" aria-pressed="false"><svg><use href="#i-focus"/></svg><span>專注模式</span></button>
+ </div>
+</header>
+<main>
+ <aside id="directory" aria-label="選擇經脈">
+  <div class="sidebar-heading"><h2>十二經脈</h2><span>MERIDIANS</span><button class="close-picker round" aria-label="關閉選單"><svg><use href="#i-close"/></svg></button></div>
+  <nav id="choices"></nav>
+ </aside>
+ <button class="backdrop" id="cover" aria-label="關閉選單" tabindex="-1"></button>
+ <section id="viewer" aria-label="立體人體">
+  <div class="viewbar">
+   <button class="show-picker" id="picker" aria-expanded="false"><svg><use href="#i-menu"/></svg><span>足陽明胃經</span><small>ST</small></button>
+   <div class="switches">
+    <button title="顯示或隱藏穴名" id="tags" aria-pressed="true"><svg><use href="#i-tag"/></svg>穴名</button>
+    <button title="疊加顯示全部十二經脈" id="all" aria-pressed="false"><svg><use href="#i-all"/></svg>全經</button>
+   </div>
+   <div class="views" aria-label="預設視角">
+    <button data-view="0">正面</button><button data-view="90">側面</button><button data-view="180">背面</button>
+    <button id="spin" aria-pressed="false"><svg><use href="#i-turn"/></svg>自轉</button>
+   </div>
+  </div>
+  <div id="stage" role="group" tabindex="0" aria-label="可旋轉立體人體。拖曳旋轉，雙指縮放，點選穴名放大。鍵盤可使用方向鍵、加減鍵與空白鍵。">
+    <div id="dial" aria-hidden="true"></div>
+    <div class="pedestal"></div>
+    <canvas id="bodyCanvas" aria-hidden="true"></canvas>
+    <canvas id="paths" aria-hidden="true"></canvas>
+    <div id="labels"></div>
+    <div class="loader" role="status">載入 3D 人體⋯</div>
+    <div class="tools">
+     <button id="plus" title="放大" aria-label="放大"><svg><use href="#i-plus"/></svg></button>
+     <button id="minus" title="縮小" aria-label="縮小"><svg><use href="#i-minus"/></svg></button>
+     <button id="origin" title="回到全身視角" aria-label="回到全身視角"><svg><use href="#i-home"/></svg></button>
+    </div>
+    <div id="reading" hidden><strong></strong><span></span><button class="round" title="返回全身" aria-label="返回全身"><svg><use href="#i-close"/></svg></button></div>
+    <div class="rotate-note"><svg><use href="#i-hand"/></svg>拖曳旋轉<span> · 縮放細看</span></div>
+  </div>
+  <div id="player">
+   <button id="play" aria-label="暫停循行" title="暫停循行"><svg><use href="#i-pause"/></svg></button>
+   <div class="transport">
+    <div class="statusline"><b id="place">循行中</b><span id="moment"></span></div>
+    <div class="line"><input type="range" min="0" max="1000" step="1" value="0" id="time" aria-label="循行進度"><div id="ticks"></div></div>
+   </div>
+   <button id="speed" title="切換播放速度" aria-label="播放速度">1×</button>
+   <button id="follow" title="鏡頭跟隨循行光點" aria-label="跟隨循行光點" aria-pressed="false"><svg><use href="#i-home"/></svg><span>跟隨</span></button>
+   <button id="next" title="下一條經脈" aria-label="下一條經脈"><svg><use href="#i-next"/></svg></button>
+  </div>
+  <nav id="quick" aria-label="直達代表穴位"></nav>
+ </section>
+ <aside id="learn" aria-label="經脈與穴位介紹">
+  <div class="feature">
+   <div class="eng" id="eng"></div>
+   <h2 id="title"></h2>
+   <div class="info"><span id="polarity"></span><span id="count"></span></div>
+   <p id="copy"></p>
+  </div>
+  <div class="stops">
+   <div class="points-caption"><h3>循行選穴</h3><span><svg><use href="#i-zoom"/></svg>點選放大</span></div>
+   <div id="points"></div>
+  </div>
+  <p class="disclaimer">體表循行簡圖，僅供經絡認識與學習。</p>
+ </aside>
+</main>
+</div>
+<dialog id="cast" aria-labelledby="castTitle">
+ <div class="cast-top">
+  <div><h2 id="castTitle">人體圖鑑</h2><span class="eng">BODY ATLAS</span></div>
+  <button class="round" id="castClose" aria-label="關閉人體圖鑑"><svg><use href="#i-close"/></svg></button>
+ </div>
+ <section class="artframe">
+  <div class="portrait" id="turntable"><canvas id="castCanvas" aria-label="立體人像，可拖曳旋轉或用方向鍵改變角度" tabindex="0"></canvas>
+  <button id="castSpin" aria-pressed="false"><svg><use href="#i-turn"/></svg>自轉</button></div>
+  <div id="plates" hidden>
+   <figure><img alt="正面彩鉛原畫" src="plate-front.webp"><figcaption>正面</figcaption></figure>
+   <figure><img alt="背面彩鉛原畫" loading="lazy" src="plate-back.webp"><figcaption>背面</figcaption></figure>
+  </div>
+ </section>
+ <div id="castMode" aria-label="人體圖鑑視圖"><button data-mode="bust" aria-pressed="true">立體半身</button><button data-mode="body" aria-pressed="false">立體全身</button><button data-mode="ref" aria-pressed="false">彩鉛原畫</button></div>
+ <div class="cast-bottom">
+  <p id="castTip">左右拖曳即可轉動人像。</p>
+  <button id="castEnter">看經絡循行<svg><path d="M3 10h13m-5-5 5 5-5 5"/></svg></button>
+ </div>
+</dialog>
+<dialog id="help" aria-labelledby="guide-heading">
+ <button class="round" id="dismiss" aria-label="關閉說明"><svg><use href="#i-close"/></svg></button>
+ <div class="eng">MERIDIAN ATLAS</div>
+ <h2 id="guide-heading">循氣識身</h2>
+ <p>轉動人體，觀察同一條經脈如何繞過肩、肘和手腕。</p>
+ <button id="castButton" aria-haspopup="dialog" disabled><svg aria-hidden="true"><use href="#i-turn"/></svg>開啟人體圖鑑</button>
+ <h3>先試這三個動作</h3>
+ <ol><li>拖曳人體，左右旋轉或上下俯仰。雙指可縮放，電腦上可用滾輪。放大後按住 Shift 拖曳或用雙指平移。</li>
+ <li>按「跟隨」，鏡頭就會隨光點移動。拖曳時間軸可以慢慢看。點「自轉」能沿一圈觀察同一條經脈。</li>
+ <li>試著切換足少陰腎經，點「湧泉」就能轉到腳底。點準星回到全身。「全經」可同時顯示十二經脈，方便比較。</li></ol>
+ <h3>怎麼讀這張圖</h3>
+ <p>實線是面向你的路段，淡虛線提示被身體遮住的路段。兩側同步的光點顯示循行方向，圈點標示本頁選出的穴位。播放速度只為方便觀察。</p>
+ <p>依傳統中醫的經脈與經穴排列，摘繪十二正經各一條主要體表路線，部分轉折合併，僅畫出部分分支。未呈現完整的臟腑內行路徑。每經標出五個代表穴位，穴數按單側計。</p>
+ <p>立體模型上的位置為示意，存在體型與姿勢差異。這是傳統經絡的學習圖譜，不可用於精確取穴、下針或診療。</p>
+ <h3>圖譜參考與製作</h3>
+ <ul><li><a href="https://www.nricm.edu.tw/var/file/0/1000/img/134/663749534.pdf" rel="noopener" target="_blank">《新編彩圖針灸學》經絡篇</a>，經脈走向與循行次序。</li>
+ <li><a href="https://iris.who.int/bitstream/handle/10665/353407/9789290613831-eng.pdf?sequence=1" target="_blank" rel="noopener">世界衛生組織西太平洋地區標準針灸穴位定位</a>，經穴名稱、代碼及體表參照。</li>
+ <li>依正背面、側臉及手足彩鉛圖，在 <a href="https://static.makehumancommunity.org/mpfb/faq/can_i_sell_models.html" target="_blank" rel="noopener">MakeHuman 的 CC0 人體網格</a>上調整輪廓、姿勢與表面紋理。為了看清掌心，雙臂向外展開，經脈依模型另繪。<a href="notice-noto.txt" target="_blank" rel="noopener">字體授權</a>。</li></ul>
+ <p class="keys">鍵盤操作　方向鍵旋轉，＋／－縮放，空白鍵播放或暫停，Home 復位，Esc 返回。</p>
+</dialog>
+<noscript>請開啟 JavaScript 以顯示互動經絡圖譜。</noscript>
+</body></html>

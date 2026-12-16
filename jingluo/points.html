@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>穴位總覽｜經絡有解 · 植物有解</title>
+<meta name="description" content="十二經脈六十個代表穴位一覽。可依穴名、代碼、經脈或身體部位查詢，點選即可在立體人體上看位置。">
+<meta name="theme-color" content="#f8f6ee">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="preload" href="serif.woff2?v=3" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="points.css?v=1">
+<script src="points-data.js?v=2" defer></script><script src="points.js?v=1" defer></script>
+</head>
+<body>
+<header>
+ <a class="brand" href="index.html" aria-label="回到經絡有解首頁"><img src="mark.svg" width="44" height="44" alt=""><span class="h1">經絡有解</span><i class="seal">循氣<br>識身</i><span class="byline">植物有解</span></a>
+ <a class="back" href="index.html"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="12" rx="10.4" ry="4.7"/><ellipse cx="12" cy="12" rx="4.7" ry="10.4" transform="rotate(25 12 12)"/></svg><span>回到 3D 圖譜</span></a>
+</header>
+
+<main>
+ <section class="intro">
+  <div class="eng">ACUPOINT INDEX</div>
+  <h1>穴位總覽</h1>
+  <p>十二經脈，每經五個代表穴，共六十穴。輸入穴名或代碼即可查詢，點選穴位會回到立體人體並放大該處。</p>
+ </section>
+
+ <div class="finder" role="search">
+  <label class="search"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15.3 15.3 5.7 5.7"/></svg>
+   <input id="q" type="search" placeholder="輸入穴名或代碼，如 合谷、ST36" autocomplete="off" aria-label="搜尋穴位">
+   <button id="clear" type="button" aria-label="清除搜尋" hidden><svg viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></svg></button>
+  </label>
+  <div class="filters">
+   <div class="row"><span class="label">部位</span><div class="chips" id="regions"></div></div>
+   <div class="row"><span class="label">經脈</span><div class="chips" id="channels"></div></div>
+  </div>
+  <div class="status"><span id="tally" aria-live="polite"></span><button id="reset" type="button" hidden>清除全部條件</button></div>
+ </div>
+
+ <div id="results"></div>
+ <p class="empty" id="empty" hidden>找不到符合的穴位。<br>這裡收錄十二經各五個代表穴，可以試試其他穴名、經名或部位。</p>
+
+ <footer>
+  <p><b>特定穴標示</b>　井、滎、輸、合為五輸穴，木、火、土、金、水穴是五輸穴的五行屬性；原穴為臟腑原氣所過之處；募穴在胸腹、背俞穴在背腰；絡穴聯絡表裡兩經；下合穴為六腑之氣下合於足三陽經的穴位；八脈交會穴通奇經八脈；交會穴為兩條以上經脈交會之處；筋會、髓會、臟會屬八會穴。定位描述與標籤依「V4.1 60穴定位初審」。</p>
+  <p>穴位位置為體表簡要描述，僅供經絡認識與學習，不可用於精確取穴、下針或診療。穴名與代碼依世界衛生組織西太平洋地區標準針灸穴位定位。</p>
+ </footer>
+</main>
+</body>
+</html>
