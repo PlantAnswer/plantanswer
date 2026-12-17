@@ -81,7 +81,7 @@ footer a{text-underline-offset:5px}
 <header class="bar">
  <div class="wrap">
   <a class="brand" href="zhenyuan.html" aria-label="真元草本 首頁"><span class="seal" aria-hidden="true">真元<br>草本</span><b>真元草本</b><small>ZHEN YUAN HERBAL</small></a>
-  <a class="back" href="zhenyuan.html">← 回真元草本</a>
+  <a class="back" href="zhenyuan.html" data-home="zhenyuan.html"><span>← 回<span data-home-name>真元草本</span></span></a>
  </div>
 </header>
 
@@ -132,9 +132,9 @@ footer a{text-underline-offset:5px}
 <footer>
  <div class="wrap">
   <p><b style="color:var(--herb);font-weight:500;letter-spacing:.12em">免責聲明</b>　中醫小教室各頁為中醫文化與經絡穴位知識的學習資料，僅供認識與教學使用，不構成醫療建議，也不能取代醫師的診斷與治療。穴位位置為示意，請勿據以自行針刺、艾灸或判斷疾病；身體不適時，請諮詢合格的中醫師或醫師。本頁內容與真元草本、植物有解販售的產品無關；產品為一般外用化粧品，不具醫療效能。</p>
-  <p><a href="zhenyuan.html">← 回真元草本</a></p>
+  <p><a href="zhenyuan.html" data-home="zhenyuan.html">← 回<span data-home-name>真元草本</span></a></p>
  </div>
 </footer>
-<script>try{var h=sessionStorage.getItem('pa-home');if(h&&h!=='zhenyuan.html'){document.querySelectorAll('a[href="zhenyuan.html"]').forEach(function(a){a.setAttribute('href',h);if(/回真元草本/.test(a.textContent))a.textContent='← 回植物有解'})}}catch(e){}</script>
+<script src="home.js?v=3"></script>
 </body>
 </html>
