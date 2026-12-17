@@ -4,6 +4,11 @@
 <script src="config.js"></script>
 <meta name="description" content="植物有解｜真元草本漢方精油。身體有問，植物有解。">
 <script>try{sessionStorage.setItem('pa-home','wabi.html')}catch(e){}</script>
+<style>/* 選單五顆按鈕：品牌英文不換行、窄螢幕收起；手機五顆排成一列 */
+.brand small{white-space:nowrap}
+@media (max-width:1320px){.brand small{display:none}}
+@media (max-width:560px){.bar nav.tabs{display:grid;grid-template-columns:1fr 1fr 1fr 1.22fr 1fr;gap:4px;letter-spacing:0;font-size:clamp(10px,3vw,13.5px)}.bar nav.tabs a{justify-content:center;padding:0;min-width:0;font-size:clamp(10px,3vw,13.5px);letter-spacing:0;white-space:nowrap}}
+</style>
 </head><body>
 <title>植物有解 侘寂版</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -427,7 +432,7 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:70;opa
 .svc .head .latin-title{font-size:clamp(40px,5.4vw,64px);color:var(--brass)}
 .svc .head h2{font-size:clamp(24px,2.8vw,32px);letter-spacing:.1em;margin-top:6px}
 .svc .head p.sub{color:var(--ink-2);max-width:32em;margin-top:14px;font-size:15px}
-.svc-nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--brass);border-left:1px solid var(--rule);margin-top:clamp(28px,4vw,44px)}
+.svc-nav{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--brass);border-left:1px solid var(--rule);margin-top:clamp(28px,4vw,44px)}
 .svc-nav a{display:grid;gap:6px;padding:20px 18px;border-right:1px solid var(--rule);border-bottom:1px solid var(--rule);text-decoration:none;min-width:0;transition:background .3s}
 .svc-nav a:hover{background:var(--oat)}
 .svc-nav b{font-family:var(--serif);font-weight:500;font-size:17px;letter-spacing:.12em}
@@ -662,7 +667,7 @@ fieldset.opt legend{font-family:var(--serif);font-size:15px;letter-spacing:.1em;
 <header class="bar">
   <div class="wrap">
     <a class="brand" href="#singles" aria-label="真元草本｜植物有解 首頁"><span class="seal" aria-hidden="true">植物<br>有解</span><b class="duo"><span>真元草本<i aria-hidden="true">｜</i></span><span>植物有解</span></b><small>PLANT ANSWER</small></a>
-    <nav class="tabs" aria-label="商品分類"><a href="#singles" data-tab="single">單方精油</a><a href="#top" data-tab="blend">複方精油</a><a href="bencao.html">本草有情</a><a href="jieqi.html">二十四節氣</a></nav>
+    <nav class="tabs" aria-label="商品分類"><a href="#singles" data-tab="single">單方精油</a><a href="#top" data-tab="blend">複方精油</a><a href="bencao.html">本草有情</a><a href="jieqi.html">二十四節氣</a><a href="xuetang.html">中醫教室</a></nav>
     <a class="userbtn" href="#account" id="userBtn" aria-label="會員"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="3.8" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M4.5 20c1.2-3.8 4-5.6 7.5-5.6s6.3 1.8 7.5 5.6" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg><span class="ut" id="userTxt">會員</span></a>
     <button class="cartbtn" id="openCart" type="button" aria-label="購物車"><span class="ct">購物車</span><svg class="bag" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1 12H6z" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8" fill="none" stroke="currentColor" stroke-width="1.2"/></svg> <span class="num" id="cartN">0</span></button>
   </div>
@@ -825,6 +830,7 @@ fieldset.opt legend{font-family:var(--serif);font-size:15px;letter-spacing:.1em;
         <a href="#book"><span class="latin-title">Courses</span><b>香氣課程諮詢</b><small>調香體驗、線上課程</small></a>
         <a href="#corporate"><span class="latin-title">Corporate</span><b>企業送禮</b><small>大量訂購、客製卡片，歡迎私訊</small></a>
         <a href="#shipping"><span class="latin-title">Delivery</span><b>運送與退換</b><small>運費、出貨、鑑賞期</small></a>
+        <a href="xuetang.html"><span class="latin-title">Classroom</span><b>中醫小教室</b><small>3D 經絡、361 穴位圖譜、把脈圖解</small></a>
       </nav>
 
       <section class="blk" id="book">
@@ -914,7 +920,7 @@ fieldset.opt legend{font-family:var(--serif);font-size:15px;letter-spacing:.1em;
     </div>
     <div><h4>CONTACT</h4><p>LINE 官方帳號<br><span class="num" id="lineId">@795smcix</span><button class="copybtn" type="button" id="copyLine">複製</button></p></div>
     <div><h4>SHOPPING</h4><p><a href="#account">會員登入</a><br><a href="#track">訂單查詢</a><br>付款：銀行轉帳<br>滿 NT$3,000 免運</p></div>
-    <div><h4>SERVICES</h4><p><a href="#book">香氣課程諮詢</a><br><a href="#corporate">企業送禮</a><br><a href="#shipping">運送與退換</a></p></div>
+    <div><h4>SERVICES</h4><p><a href="#book">香氣課程諮詢</a><br><a href="#corporate">企業送禮</a><br><a href="#shipping">運送與退換</a><br><a href="xuetang.html">中醫小教室</a></p></div>
     <p class="legal">本產品為一般外用化粧品，不具醫療效能，無法取代專業醫療。若有身體不適或特殊健康狀況，請諮詢專科醫師。特價以頁面標示為準。<br>※ 古籍內容為養生文化分享，不代表產品具醫療效果。</p>
   </div>
 </footer>
