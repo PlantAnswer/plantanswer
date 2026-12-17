@@ -4,4 +4,5 @@
 const search=document.querySelector('#query'),cards=[...document.querySelectorAll('.card')];
 search.oninput=()=>{let n=0;const term=search.value.trim().toLowerCase();for(const card of cards){card.hidden=!(card.dataset.key+' '+card.textContent).toLowerCase().includes(term);if(!card.hidden)n++}document.querySelector('#count').textContent=n+' 款';document.querySelector('#empty').hidden=n!==0};
 function show(){if(location.hash.startsWith('#oil'))window.scrollTo(0,0)}window.addEventListener('hashchange',show);
-</script></body></html>
+</script><script src="home.js"></script>
+</body></html>
