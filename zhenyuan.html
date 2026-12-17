@@ -687,6 +687,25 @@ body::after{opacity:.04}
 .zy-hero .pill.line:hover{background:var(--paper);color:var(--herb)}
 .zy-mt{position:absolute;left:0;right:0;bottom:0;width:100%;height:clamp(90px,12vw,140px);display:block}
 .zy-mt .m1{fill:var(--sand);opacity:.28}.zy-mt .m2{fill:var(--sand);opacity:.5}.zy-mt .m3{fill:var(--linen)}
+/* 首圖質感：墨綠分層光影、宣紙纖維紋理、學苑印記浮水印、金色細線；間距收緊 */
+.zy-hero{background:
+  radial-gradient(70% 90% at 88% 8%,rgba(122,146,112,.42) 0%,rgba(122,146,112,0) 62%),
+  radial-gradient(60% 80% at 4% 100%,rgba(16,24,19,.55) 0%,rgba(16,24,19,0) 65%),
+  linear-gradient(158deg,#3B4F40 0%,#344538 42%,#2B3A2F 100%);
+  border-top:1px solid rgba(196,165,116,.28);isolation:isolate}
+.zy-hero::before{content:"";position:absolute;z-index:-1;right:max(2vw,calc(50% - 600px));top:50%;height:122%;aspect-ratio:554/700;transform:translateY(-55%);background:url(xuewei/img/logo_wm.png) center/contain no-repeat;opacity:.065;pointer-events:none}
+.zy-hero::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:.22;mix-blend-mode:overlay;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.zy-hero .wrap{position:relative;gap:clamp(20px,3.6vw,44px);padding-block:clamp(26px,3.6vw,44px) clamp(78px,8.5vw,104px)}
+.zy-text{gap:12px}
+.zy-hero .eyebrow{display:flex;align-items:center;gap:14px;color:#C9AE82}
+.zy-hero .eyebrow::before{content:"";width:34px;height:1px;background:linear-gradient(90deg,#C4A574,rgba(196,165,116,.2))}
+.zy-name{letter-spacing:.08em}
+.zy-vert{font-size:clamp(30px,4.4vw,46px);text-shadow:0 1px 18px rgba(16,24,19,.35)}
+.zy-vert .seal{margin-top:12px;box-shadow:0 0 0 1px rgba(248,243,235,.25)}
+.zy-btns{margin-top:8px}
+.zy-mt{height:clamp(62px,7.5vw,92px)}
+.zy-mt .m1{fill:#7E8B6F;opacity:.32}.zy-mt .m2{fill:var(--sand);opacity:.42}
+@media (max-width:520px){.zy-hero::before{right:-70px;top:30%;height:70%;opacity:.035}.zy-hero .eyebrow::before{display:none}.zy-hero .wrap{padding-block:22px 70px}.zy-lead{font-size:15px}}
 .apo .head h2{color:var(--herb)}
 [data-cat="all"]{--cat:var(--herb)}
 /* 頁尾 */
