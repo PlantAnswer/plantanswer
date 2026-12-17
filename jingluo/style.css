@@ -278,3 +278,5 @@ body:has(#cast[open]){overflow:hidden}
 @media(max-width:640px){#homeLink{font-size:14px;gap:4px}#homeLink svg{width:18px}}
 @media(max-width:480px){#homeLink span{display:none}#homeLink{width:30px;justify-content:center}}
 @media(max-width:480px){h1{white-space:nowrap}#guide svg{display:none}.headtools{gap:7px}.brand{gap:6px}}
+
+.disc-open{margin-left:6px;color:inherit;text-decoration:underline;text-underline-offset:3px}

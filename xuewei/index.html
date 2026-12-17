@@ -224,7 +224,7 @@ body.proj .ttl h2{font-size:64px}
       <div class="nav2"><button id="prev">← 上一穴</button><button id="next">下一穴 →</button></div></div>
     <div class="caution" id="caut" hidden></div>
     <div class="blk"><h3>定位</h3><div id="loc"></div></div>
-    <div class="blk"><h3 id="fxh">功效與主治</h3><p id="fx"></p><p class="src" id="fxsrc" hidden></p></div>
+    <div class="blk"><h3 id="fxh">功效與主治</h3><p id="fx"></p><p class="src" id="fxsrc" hidden></p><p class="discl">以上為傳統醫籍記載，僅供學習，不代表療效，也不構成醫療建議。</p></div>
     <div class="blk prac" id="prac" hidden><h3>日常按壓練習</h3><p id="pracx"></p></div>
     <div class="blk"><h3>配穴</h3><p id="pei"></p></div>
     <p class="warn">本圖譜為教學用途，圖片為 AI 生成的寫實人像；穴位依骨度分寸與體表標誌換算標註，雙側穴位只標一側，每個人體型不同，請以自己身上的骨性標誌為準。實際取穴、針刺與艾灸請由合格醫事人員操作。</p>
@@ -410,5 +410,7 @@ if(!byCode[location.hash.slice(1)])curMer='FAV';
 if(location.hash==='#map'){const h0='#map';select('LI4');history.replaceState(null,'',h0);setPage(true)}else select(byCode[location.hash.slice(1)]?location.hash.slice(1):'LI4');
 }
 </script>
+<footer class="discf"><p><b>免責聲明</b>　本頁為中醫文化與經絡穴位知識的學習資料，僅供認識與教學使用，不構成醫療建議，也不能取代醫師的診斷與治療。穴位位置為示意，請勿據以自行針刺、艾灸或判斷疾病；身體不適時，請諮詢合格的中醫師或醫師。本頁內容與真元草本、植物有解販售的產品無關；產品為一般外用化粧品，不具醫療效能。</p><p><a href="../xuetang.html">← 中醫小教室</a></p></footer>
+<style>.discl{margin:8px 0 0;font-size:12.5px;color:var(--mut)}.discf{max-width:1240px;margin:8px auto 0;padding:18px 16px 40px;border-top:1px solid var(--line);color:var(--mut);font-size:13.5px;line-height:1.85}.discf p{margin:0 0 6px}.discf b{color:var(--ink)}.discf a{color:inherit}</style>
 </body>
 </html>

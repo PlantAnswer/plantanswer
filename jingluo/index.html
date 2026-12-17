@@ -8,7 +8,7 @@
 <link rel="icon" href="mark.svg" type="image/svg+xml">
 <link rel="preload" href="form.bin?v=3" as="fetch" crossorigin>
 <link rel="preload" href="serif.woff2?v=3" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=5">
+<link rel="stylesheet" href="style.css?v=6">
 <script>const bodyData=fetch('form.bin?v=3').then(r=>{if(!r.ok)throw Error('model');return r.arrayBuffer()});
 const textureData=new Promise((resolve,reject)=>{
  const im=new Image();
@@ -111,7 +111,7 @@ const textureData=new Promise((resolve,reject)=>{
    <div class="points-caption"><h3>循行選穴</h3><span><svg><use href="#i-zoom"/></svg>點選放大</span></div>
    <div id="points"></div>
   </div>
-  <p class="disclaimer">體表循行簡圖，僅供經絡認識與學習。</p>
+  <p class="disclaimer">體表循行簡圖，僅供經絡認識與學習，不構成醫療建議。<a href="#" class="disc-open" onclick="document.getElementById('guide').click();return false">免責聲明</a></p>
  </aside>
 </main>
 </div>
@@ -147,7 +147,7 @@ const textureData=new Promise((resolve,reject)=>{
  <h3>怎麼讀這張圖</h3>
  <p>實線是面向你的路段，淡虛線提示被身體遮住的路段。兩側同步的光點顯示循行方向，圈點標示本頁選出的穴位。播放速度只為方便觀察。</p>
  <p>依傳統中醫的經脈與經穴排列，摘繪十二正經各一條主要體表路線，部分轉折合併，僅畫出部分分支。未呈現完整的臟腑內行路徑。每經標出五個代表穴位，穴數按單側計。</p>
- <p>立體模型上的位置為示意，存在體型與姿勢差異。這是傳統經絡的學習圖譜，不可用於精確取穴、下針或診療。</p>
+ <p>立體模型上的位置為示意，存在體型與姿勢差異。這是傳統經絡的學習圖譜，不可用於精確取穴、下針或診療。</p><p><b>免責聲明</b>　本頁為中醫文化與經絡穴位知識的學習資料，僅供認識與教學使用，不構成醫療建議，也不能取代醫師的診斷與治療。穴位位置為示意，請勿據以自行針刺、艾灸或判斷疾病；身體不適時，請諮詢合格的中醫師或醫師。本頁內容與真元草本、植物有解販售的產品無關；產品為一般外用化粧品，不具醫療效能。</p>
  <h3>圖譜參考與製作</h3>
  <ul><li><a href="https://www.nricm.edu.tw/var/file/0/1000/img/134/663749534.pdf" rel="noopener" target="_blank">《新編彩圖針灸學》經絡篇</a>，經脈走向與循行次序。</li>
  <li><a href="https://iris.who.int/bitstream/handle/10665/353407/9789290613831-eng.pdf?sequence=1" target="_blank" rel="noopener">世界衛生組織西太平洋地區標準針灸穴位定位</a>，經穴名稱、代碼及體表參照。</li>
