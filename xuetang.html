@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>中醫小教室｜真元草本漢方精油學苑</title>
+<meta name="description" content="真元草本漢方精油學苑的中醫小教室：3D 十二經脈循行、十四經 361 穴定位圖譜、中醫把脈圖解，三份學習資料一次找到。">
+<meta name="theme-color" content="#344538">
+<link rel="icon" href="xuewei/img/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;500;600&family=Noto+Sans+TC:wght@300;400;500&family=Jost:wght@300;400&family=Cormorant+Garamond:ital,wght@1,300;1,400&display=swap">
+<style>
+/* 真元草本 CIS：本草墨綠為主色，宣紙米白、溫潤木棕為輔，印泥朱只用在印章 */
+:root{--herb:#344538;--herb-d:#26332A;--paper:#F8F3EB;--card:#FFFCF6;--ink:#3D3532;--ink-2:#6F625B;--rule:#E3D7CB;--umber:#AB795D;--wood-l:#D9B9A4;--seal:#A8463E;
+ --serif:"Noto Serif TC","Songti TC","PMingLiU",serif;--sans:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;--latin:"Jost","Futura","Helvetica Neue",sans-serif;--display:"Cormorant Garamond",Georgia,serif;color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 16px/1.9 var(--sans);-webkit-font-smoothing:antialiased}
+h1,h2,h3,p{margin:0}h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.4}
+a{color:inherit}
+:focus-visible{outline:1.5px solid var(--umber);outline-offset:4px}
+.wrap{max-width:1180px;margin:0 auto;padding-inline:20px}
+.latin{font-family:var(--display);font-style:italic;font-weight:300;letter-spacing:.01em}
+.seal{display:inline-grid;place-items:center;width:30px;height:30px;background:var(--seal);color:var(--paper);font:11px/1.05 var(--serif);text-align:center;border-radius:2px;flex-shrink:0}
+
+.bar{position:sticky;top:0;z-index:20;background:var(--herb);color:var(--paper);border-bottom:1px solid var(--herb-d)}
+.bar .wrap{height:72px;display:flex;align-items:center;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand b{font:500 20px var(--serif);letter-spacing:.24em;white-space:nowrap}
+.brand small{font:11px var(--latin);letter-spacing:.2em;color:var(--wood-l)}
+.back{margin-left:auto;display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 18px;border:1px solid #F8F3EB99;border-radius:999px;text-decoration:none;font-size:14px;letter-spacing:.12em;white-space:nowrap;transition:background .3s,color .3s}
+.back:hover{background:var(--paper);color:var(--herb)}
+
+.hero{padding:clamp(48px,8vw,96px) 0 clamp(32px,5vw,56px);text-align:center}
+.hero .latin{display:block;font-size:clamp(20px,2.4vw,26px);color:var(--umber);margin-bottom:6px}
+.hero h1{font-size:clamp(32px,4.6vw,52px);letter-spacing:.24em;color:var(--herb);padding-left:.24em}
+.hero p{max-width:34em;margin:18px auto 0;color:var(--ink-2);font-size:15.5px}
+.path{display:flex;justify-content:center;flex-wrap:wrap;gap:6px 0;margin-top:26px;font-size:14px;color:var(--ink-2);letter-spacing:.08em}
+.path span{display:inline-flex;align-items:center}
+.path span+span:before{content:"";width:28px;height:1px;background:var(--umber);margin:0 12px;opacity:.6}
+.path b{font:500 12px var(--latin);color:var(--umber);margin-right:6px}
+
+.rooms{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2.4vw,28px);padding-bottom:clamp(48px,7vw,88px)}
+.room{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--rule);border-radius:4px;overflow:hidden;transition:transform .3s,box-shadow .3s}
+.room:hover{transform:translateY(-3px);box-shadow:0 14px 34px #26332A14}
+.shot{display:block;aspect-ratio:16/10;overflow:hidden;background:var(--rule);border-bottom:1px solid var(--rule)}
+.shot img{width:100%;height:100%;object-fit:cover;object-position:top left;display:block;transition:transform .6s}
+.room:hover .shot img{transform:scale(1.03)}
+.body{display:flex;flex-direction:column;flex:1;padding:22px 24px 24px}
+.no{display:flex;align-items:baseline;gap:10px;margin-bottom:6px}
+.no b{font:300 13px var(--latin);letter-spacing:.2em;color:var(--umber)}
+.no .latin{font-size:17px;color:var(--ink-2)}
+.room h2{font-size:clamp(21px,1.8vw,24px);letter-spacing:.12em;color:var(--herb)}
+.room h2 a{text-decoration:none}
+.room h2 a:after{content:"";position:absolute;inset:0}
+.room{position:relative}
+.room p{margin-top:10px;color:var(--ink-2);font-size:15px;line-height:1.85;flex:1}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:16px 0 18px}
+.tags span{font-size:12.5px;letter-spacing:.06em;padding:3px 10px;border:1px solid var(--rule);border-radius:999px;color:var(--ink-2);background:var(--paper)}
+.acts{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px}
+.go{position:relative;z-index:1;display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0 22px;border-radius:999px;background:var(--herb);color:var(--paper);text-decoration:none;font-size:14px;letter-spacing:.16em;transition:background .3s}
+.go:hover{background:var(--herb-d)}
+.sub{position:relative;z-index:1;font-size:14px;letter-spacing:.06em;text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:1px;color:var(--ink-2)}
+.sub:hover{color:var(--umber)}
+
+footer{border-top:1px solid var(--rule);padding:28px 0 48px;color:var(--ink-2);font-size:13.5px;line-height:1.9}
+footer .wrap{display:grid;gap:10px}
+footer a{text-underline-offset:5px}
+
+@media(max-width:960px){.rooms{grid-template-columns:1fr 1fr}.rooms .room:last-child{grid-column:1/-1;flex-direction:row}.rooms .room:last-child .shot{width:46%;aspect-ratio:auto;border-bottom:0;border-right:1px solid var(--rule)}}
+@media(max-width:640px){
+ .bar .wrap{height:60px}.brand b{font-size:17px;letter-spacing:.16em}.brand small{display:none}.back{padding:0 14px;font-size:13px;letter-spacing:.06em}
+ .rooms{grid-template-columns:1fr}.rooms .room:last-child{flex-direction:column}.rooms .room:last-child .shot{width:auto;aspect-ratio:16/10;border-right:0;border-bottom:1px solid var(--rule)}
+ .path{flex-direction:column;align-items:center}.path span+span:before{display:none}
+ .body{padding:18px 18px 20px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="bar">
+ <div class="wrap">
+  <a class="brand" href="zhenyuan.html" aria-label="真元草本 首頁"><span class="seal" aria-hidden="true">真元<br>草本</span><b>真元草本</b><small>ZHEN YUAN HERBAL</small></a>
+  <a class="back" href="zhenyuan.html">← 回真元草本</a>
+ </div>
+</header>
+
+<main class="wrap">
+ <section class="hero">
+  <span class="latin">The Classroom</span>
+  <h1>中醫小教室</h1>
+  <p>真元草本漢方精油學苑整理的三份學習資料。從經絡怎麼走、穴位在哪裡，到把脈摸的是什麼，一步一步認識中醫看身體的方式。</p>
+  <div class="path" aria-label="建議學習順序"><span><b>01</b>先看經絡</span><span><b>02</b>再找穴位</span><span><b>03</b>認識脈診</span></div>
+ </section>
+
+ <section class="rooms" aria-label="學習資料">
+  <article class="room">
+   <a class="shot" href="jingluo/" tabindex="-1" aria-hidden="true"><img src="img/xuetang/jingluo.webp" alt="" width="960" height="600" loading="lazy"></a>
+   <div class="body">
+    <div class="no"><b>01</b><span class="latin">Meridians</span></div>
+    <h2><a href="jingluo/">經絡有解｜十二經脈</a></h2>
+    <p>用可以轉動的 3D 人體，看十二條經脈從哪裡出發、經過哪些部位。每條經選五個代表穴，點一下就放大到那個位置。</p>
+    <div class="tags"><span>十二經脈</span><span>60 個代表穴</span><span>3D 人體</span></div>
+    <div class="acts"><a class="go" href="jingluo/">進入經絡圖 →</a><a class="sub" href="jingluo/points.html">穴位總覽</a></div>
+   </div>
+  </article>
+
+  <article class="room">
+   <a class="shot" href="xuewei/" tabindex="-1" aria-hidden="true"><img src="img/xuetang/xuewei.webp" alt="" width="960" height="600" loading="lazy"></a>
+   <div class="body">
+    <div class="no"><b>02</b><span class="latin">Acupoints</span></div>
+    <h2><a href="xuewei/">十四經 361 穴定位圖譜</a></h2>
+    <p>在寫實人像圖上逐穴標示十四經 361 穴。可以依經絡挑選，或直接搜尋穴名、代號，查看定位方式；也有全身經絡圖可以對照。</p>
+    <div class="tags"><span>十四經</span><span>361 穴</span><span>搜尋穴名</span></div>
+    <div class="acts"><a class="go" href="xuewei/">進入穴位圖譜 →</a><a class="sub" href="xuewei/#map">全身經絡圖</a></div>
+   </div>
+  </article>
+
+  <article class="room">
+   <a class="shot" href="maizhen.html" tabindex="-1" aria-hidden="true"><img src="img/xuetang/maizhen.webp" alt="" width="960" height="600" loading="lazy"></a>
+   <div class="body">
+    <div class="no"><b>03</b><span class="latin">Pulse</span></div>
+    <h2><a href="maizhen.html">中醫把脈圖解</a></h2>
+    <p>手腕上的寸、關、尺在哪裡？醫師輕按、重按在感受什麼？用圖解認識二十八種傳統脈象的指下觸感與節律。</p>
+    <div class="tags"><span>寸關尺</span><span>二十八脈</span><span>圖解</span></div>
+    <div class="acts"><a class="go" href="maizhen.html">進入把脈圖解 →</a><a class="sub" href="maizhen.html#atlas">二十八脈</a></div>
+   </div>
+  </article>
+ </section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <p>中醫小教室的內容為中醫文化與經絡知識的學習資料，僅供認識與上課使用，不提供診斷或治療建議，也不能取代醫療檢查。身體不適時，請諮詢合格的中醫師或醫師。</p>
+  <p><a href="zhenyuan.html">← 回真元草本</a></p>
+ </div>
+</footer>
+</body>
+</html>
