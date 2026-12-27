@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>症狀搜尋｜植物有解</title>
+<meta name="description" content="用平常講話的方式查香氣用法，並提醒什麼時候該看醫生。"><meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap">
+<style>
+:root{--ys:url(img/yuanshu-search.jpg);color-scheme:light dark;--v:light-dark(#5b45a8,#2b1f58);--bg:light-dark(#fff,#13101c);--ink:light-dark(#1f1738,#f1edfb);--dim:light-dark(#5c5475,#b7aed0);--sf:light-dark(#f1edfb,#221b35);--ln:light-dark(#cfc5ea,#463a68);--y:#ffd23f}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul{margin:0;padding:0}ul{list-style:none}h1,h2{font-weight:900;line-height:1.2;text-wrap:balance}h2{font-size:clamp(30px,6vw,44px)}h3{font-size:20px;font-weight:900;line-height:1.45}
+button,input{font:inherit;color:inherit}button{cursor:pointer;border:0;background:none;padding:0;-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:3px solid var(--y);outline-offset:2px}a{color:inherit;text-underline-offset:4px}
+.b{padding:clamp(40px,7vw,76px) max(5vw,18px)}.in{max-width:1100px;margin:auto}[hidden]{display:none!important}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style></head><body>
+<style>
+.hero{background:#fdf5e9;color:#1f1738;padding-top:28px;padding-bottom:0}.hero .in{display:grid;gap:18px}
+h1{font-size:clamp(42px,12.5vw,84px);color:#4a3791}
+.sb{display:flex;border:2.5px solid #4a3791;background:#fff;color:#1f1738;border-radius:16px;padding:0 6px 0 18px;align-items:center}.sb:focus-within{outline:4px solid var(--y)}
+.sb input{flex:1;height:58px;border:0;outline:0;background:none;font-size:17px;appearance:none}.sb input::placeholder{color:#6b6385}.sb button{height:44px;padding:0 14px;font-weight:700}
+.man{position:relative;width:100%;max-width:430px;margin:0 auto;aspect-ratio:360/520}.man svg{position:absolute;inset:0;width:100%;height:100%}.ys{position:absolute;left:22.5%;width:55%;top:0;height:100%;background-image:var(--ys);background-size:404.21% 102.4%;background-position:2.595% 41.67%;-webkit-mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent)}
+.man button{position:absolute;transform:translateY(-50%);min-height:44px;padding:0 13px;border-radius:99px;background:var(--y);color:#1f1738;font-weight:900;font-size:15px;white-space:nowrap}
+.man button[aria-pressed=true]{background:#4a3791;color:#fff}
+@media(min-width:880px){.hero .in{grid-template-columns:1fr 1fr;gap:50px;align-items:center}}
+</style>
+<header class="b hero"><div class="in"><div style="display:grid;gap:16px"><a href="index.html" data-home="index.html" style="justify-self:start;min-height:44px;display:inline-flex;align-items:center">← 回<span data-home-name>植物有解</span></a><h1>哪裡不舒服？</h1><p style="font-size:17px">用平常講話的方式打出來，或點元舒身上的位置。她會示範怎麼聞、怎麼按，也會告訴你什麼時候該看醫生。</p>
+<div class="sb"><label class="sr" for="q">輸入不舒服的感覺</label><input id="q" type="search" autocomplete="off" placeholder="例如：睡不著、肩膀很緊" enterkeyhint="search"><button id="go" type="button">找</button></div></div>
+<div class="man" id="man"><div class="ys" role="img" aria-label="元舒，正面站立"></div><svg viewBox="0 0 360 520" aria-hidden="true" id="ln"></svg></div></div></header>
+
+<style>
+.cd{background:var(--sf);padding-block:22px}.cd h3{font-size:17px}.cg{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.cg button,.ch button{min-height:44px;padding:0 14px;border-radius:99px;border:2px solid var(--ln);background:var(--bg);font-weight:500;font-size:15px}
+.cg [aria-pressed=true]{background:#8f1d3a;border-color:#8f1d3a;color:#fff}.ch{display:flex;flex-wrap:wrap;gap:8px}.ch [aria-pressed=true]{background:var(--v);border-color:var(--v);color:#fff}
+</style>
+<main><section class="b cd"><div class="in"><h3 id="ct">先勾選符合的狀況，不適合的精油會自動拿掉</h3><div class="cg" id="cg" role="group" aria-labelledby="ct"></div></div></section>
+
+<style>
+#out{scroll-margin-top:8px}.rs{display:grid;gap:26px;margin-top:22px}
+.al{border-radius:18px;padding:20px;background:light-dark(#fde5e7,#451622)}.al ul{display:grid;gap:5px;padding-left:1.15em;list-style:disc;margin-top:6px}
+.er{background:#a3142f;color:#fff}.er .tel{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}.er .tel a{background:#fff;color:#a3142f;font-weight:900;font-size:20px;border-radius:12px;padding:10px 18px;text-decoration:none}
+.sf{background:var(--v);color:#fff}.sf .tel a{color:var(--v);color:#4a3791}
+.ev{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;align-items:center}.ev i{display:flex;gap:4px}.ev i s{width:26px;height:12px;border-radius:4px;background:var(--ln)}.ev i .f{background:light-dark(#5b45a8,#a996ee)}.ev p{grid-column:1/-1}.ev small{font-size:14px;display:block;grid-column:1/-1;color:var(--dim)}
+.ol{display:grid;gap:12px;margin-top:12px}.ol li{display:grid;grid-template-columns:62px 1fr;gap:16px;padding:16px;border-radius:18px;background:var(--sf);align-items:center}
+.ol .bt{height:122px;width:auto}.ol p{line-height:1.6}.ol small{display:block;font-size:14px;line-height:1.55;color:var(--dim);margin-top:4px}.ol .sun{color:light-dark(#8a4300,#ffc27a);font-weight:700}
+.rc{background:var(--y);color:#1f1738;border-radius:20px;padding:22px}.rc .dr{display:grid;gap:6px;margin:12px 0}.rc .dr div{display:flex;justify-content:space-between;font-weight:900;font-size:19px;border-bottom:2px solid #1f173833;padding-bottom:6px}
+.dm{margin:0;border-radius:20px;overflow:hidden;background:#fdf5e9;color:#1f1738}.dv{background-image:var(--ys);background-repeat:no-repeat}.dv svg{width:100%;height:100%;display:block}
+.dm figcaption{padding:16px 20px 20px}.dm b{font-size:20px;font-weight:900}.dm ol{margin:8px 0 0;padding:0;list-style:none;counter-reset:a;display:grid;gap:9px}.dm li{counter-increment:a;padding-left:38px;position:relative;line-height:1.6}.dm li::before{content:counter(a);position:absolute;left:0;top:-1px;width:27px;height:27px;border-radius:50%;background:#c2185b;color:#fff;font-weight:900;text-align:center;line-height:27px;font-size:15px}.dm small{display:block;margin-top:10px;font-size:14px;line-height:1.55;color:#5c5475}
+.fl{stroke-dasharray:9 8;animation:fl .9s linear infinite}@keyframes fl{to{stroke-dashoffset:-17}}.pu{transform-box:fill-box;transform-origin:center;animation:pu 1.5s ease-out infinite}@keyframes pu{from{transform:scale(.6);opacity:.55}to{transform:scale(1.9);opacity:0}}.wv{animation:wv 1.6s ease-in-out infinite}@keyframes wv{0%,100%{opacity:.25}50%{opacity:1}}
+.no{font-size:15px;color:var(--dim)}.no b{color:var(--ink)}
+.hp li{padding-left:1.7em;position:relative}.hp li::before{content:"";position:absolute;left:2px;top:.52em;width:13px;height:7px;border:solid light-dark(#5b45a8,#a996ee);border-width:0 0 3px 3px;transform:rotate(-45deg)}
+@media(min-width:760px){.ol{grid-template-columns:1fr 1fr}}@media(min-width:960px){.rs.g{grid-template-columns:1.25fr 1fr;gap:34px}}.col{display:grid;gap:26px;align-content:start}
+</style>
+<section class="b" id="out" aria-live="polite"><div class="in"><div class="ch" id="ch"></div><div id="res" style="margin-top:26px"></div></div></section>
+
+<style>.al2{background:var(--sf)}.al2 .ch{margin-top:18px}footer{background:#1f1738;color:#f1edfb}footer .in{display:grid;gap:12px}footer p{max-width:44em;font-size:15px}</style>
+<section class="b al2"><div class="in"><h2>全部 20 種情況</h2><div class="ch" id="all"></div></div></section></main>
+<footer class="b"><div class="in"><h2 style="font-size:28px">這一頁能做什麼、不能做什麼</h2><p>它幫你挑香氣、算滴數，讓不舒服的時候好過一點。它不能診斷，精油也不能代替藥物或看醫生。已經在吃藥的人，使用前先問醫師或藥師。</p><p>精油不可內服、不可原液塗抹，避開眼睛、黏膜和傷口。第一次用，先擦一點在手臂內側，等 24 小時。滴數以 1 滴 0.05 毫升估算。</p><p>誤食精油請不要催吐，立刻打毒藥物諮詢中心 24 小時專線 <a href="tel:0228717121">02-2871-7121</a>，有昏睡、咳嗽或喘就打 119。</p><p>「證據」是依頁面上列出的資料整理，沒有列來源的，是一般使用經驗。</p><p>本頁是精油知識的學習資料，不構成醫療建議，與真元草本、植物有解販售的產品無關；產品為一般外用化粧品，不具醫療效能。</p><p><a href="index.html" data-home="index.html" style="color:inherit">← 回<span data-home-name>植物有解</span></a></p></div></footer>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="gl"><stop offset="0" stop-color="#3d1b08"/><stop offset=".18" stop-color="#8a4313"/><stop offset=".45" stop-color="#c9731f"/><stop offset="1" stop-color="#35170a"/></linearGradient></defs></svg>
+<script>
+// no：P 孕哺 K 兒童 G 蠶豆症 A 抗凝血或阿斯匹靈過敏 E 癲癇 S 氣喘 D 寵物；cap 塗抹上限%；sun 光敏
+const O={
+薰衣草:{c:'草本',cap:1,no:'',t:'花草香，溫和好入門'},羅馬洋甘菊:{c:'花香',cap:1,no:'',t:'蘋果般的甜草香',n:'對菊科過敏的人不要用'},
+苦橙葉:{c:'柑橘',cap:1,no:'',t:'橙葉的青香，帶點木質'},雪松:{c:'木質',cap:1,no:'P',t:'乾燥木頭香，很安靜'},
+東印度檀香:{c:'木質',cap:1,no:'',t:'奶油般的木頭香'},岩蘭草:{c:'木質',cap:1,no:'P',t:'泥土與根的香氣，很沉'},
+佛手柑:{c:'柑橘',cap:.4,no:'DP',sun:1,t:'茶香般的柑橘'},野橘:{c:'柑橘',cap:1,no:'D',sun:1,t:'剝橘子的甜香'},檸檬:{c:'柑橘',cap:1,no:'D',sun:1,t:'明亮的檸檬皮'},
+葡萄柚:{c:'柑橘',cap:1,no:'D',sun:1,t:'清爽微苦的果皮'},乳香:{c:'木質',cap:1,no:'',t:'清亮的樹脂香'},印度乳香:{c:'木質',cap:1,no:'',t:'乾爽樹脂，帶松針味'},
+快樂鼠尾草:{c:'草本',cap:1,no:'PK',t:'像放涼的草本茶',n:'喝酒前後、開車前不要用'},馬鬱蘭:{c:'草本',cap:1,no:'PK',t:'溫暖的香草味'},
+玫瑰:{c:'花香',cap:.5,no:'PK',t:'真正的玫瑰花香'},埃及天竺葵:{c:'花香',cap:1,no:'P',t:'玫瑰加一點青草'},
+薄荷:{c:'草本',cap:1,no:'PKGESD',t:'強烈的清涼'},尤加利:{c:'草本',cap:1,no:'PKGESD',t:'清涼穿透的葉香'},羅文莎葉:{c:'草本',cap:1,no:'PKGESD',t:'柔和版的尤加利'},
+茶樹:{c:'草本',cap:1,no:'PKGD',t:'乾淨的藥草味'},生薑:{c:'香料',cap:1,no:'PKA',t:'溫熱的薑香'},甜茴香:{c:'香料',cap:1,no:'PKE',t:'甘草糖的甜'},
+絲柏:{c:'木質',cap:1,no:'PKGD',t:'清爽的針葉木'},杜松漿果:{c:'木質',cap:1,no:'PKGD',t:'琴酒般的清冽',n:'腎臟疾病患者先問醫師'},
+馬鞭草酮迷迭香:{c:'草本',cap:1,no:'PKGESD',t:'香草加松針'},冷杉:{c:'木質',cap:1,no:'PKGSD',t:'走進冷杉林'}
+};
+const C={P:'懷孕或哺乳',K:'給 2–12 歲孩子用',B:'給未滿 2 歲用',G:'蠶豆症',A:'用抗凝血藥、對阿斯匹靈過敏',E:'癲癇',S:'氣喘',D:'家裡有貓狗'};
+const SRC={
+nccihL:['美國國家輔助及整合健康中心：薰衣草','https://www.nccih.nih.gov/health/lavender'],
+essent:['家庭醫學期刊回顧：精油的安全與效果（2023）','https://cdn.mdedge.com/files/s3fs-public/JFP07211374.pdf'],
+head:['薄荷油與緊縮型頭痛回顧（2016）','https://pubmed.ncbi.nlm.nih.gov/27106030/'],
+nausea:['考科藍回顧：芳香嗅吸與術後噁心（2018）','https://pmc.ncbi.nlm.nih.gov/articles/PMC6494172'],
+dys:['芳香照護與經痛的系統性回顧（2018）','https://pubmed.ncbi.nlm.nih.gov/30423839/'],
+tea:['美國國家輔助及整合健康中心：茶樹精油','https://www.nccih.nih.gov/health/tea-tree-oil'],
+mayo:['梅約診所：茶樹精油','https://www.mayoclinic.org/drugs-supplements-tea-tree-oil/art-20364246'],
+nose:['薄荷醇與感冒鼻塞的雙盲試驗（1990）','https://pubmed.ncbi.nlm.nih.gov/1981905/'],
+cold:['芳香成分與感冒症狀回顧','https://pmc.ncbi.nlm.nih.gov/articles/PMC9354706/']};
+// g 身體部位 k 關鍵字 v 證據 2 有一些 1 不一致 0 不足；e 說明 s 來源；o [精油, 原因]；r 做法 {t 擴香|按摩, ml, o, d}；h 不用精油也有用；w 就醫
+const S=[
+{n:'睡不好',g:'睡眠',k:'失眠 睡不著 睡不著覺 淺眠 多夢 難入睡 半夜醒 早醒 睡眠 睡覺 醒來 覺醒',v:1,e:'一些小型研究覺得聞薰衣草後睡得比較好，但美國官方機構認為還不能確定。可以當成睡前儀式。',s:['nccihL','essent'],
+o:[['薰衣草','研究最多的一支，香氣也溫和'],['雪松','沉穩木香，幫薰衣草收尾'],['羅馬洋甘菊','甜甜的草香，適合睡前'],['東印度檀香','味道淡、留得久，枕邊很合適'],['馬鬱蘭','溫暖香草，配薰衣草很順']],r:{t:'擴香',o:[['薰衣草',2],['雪松',1]],d:'睡前 30–60 分鐘開，上床時關掉，不要整夜開。'},h:['固定時間起床，假日也一樣','睡前一小時放下手機','下午以後少喝咖啡和茶'],w:['一週有三天以上睡不好，持續超過三個月','打鼾很大聲，或睡到一半喘醒','白天累到影響開車或工作']},
+{n:'緊張、靜不下來',g:'心情',k:'焦慮 緊張 壓力 煩躁 煩 不安 心慌 心悸 靜不下來 生氣 恐慌 考試 上台',v:1,e:'有些研究覺得聞香後比較放鬆，也有研究發現跟沒有用差不多。',s:['nccihL','essent'],
+o:[['佛手柑','茶香柑橘，清亮不甜膩，建議用聞的'],['苦橙葉','青綠安靜，白天也適合'],['薰衣草','最容易入手的放鬆香氣'],['乳香','配合慢呼吸，靜坐時很好用'],['岩蘭草','很沉的土香，一滴就夠']],r:{t:'擴香',o:[['苦橙葉',2],['乳香',1]],d:'也可以各滴一滴在紙巾，吸氣數到四、吐氣數到六，做五次。'},h:['吐氣比吸氣長，重複五分鐘','出門走十分鐘','少喝咖啡因'],w:['緊張到影響工作、吃飯或睡覺超過兩週','心跳突然很快、很不規則','常常突然恐慌發作']},
+{n:'心情低落',g:'心情',k:'憂鬱 難過 沮喪 心情不好 低潮 悶悶不樂 想哭 提不起勁 失落',v:0,e:'目前沒有足夠證據說精油能改善憂鬱。喜歡的香氣可以陪你一下，但不能代替跟人談或看醫生。',s:['nccihL'],
+o:[['野橘','甜甜的橘子皮，明亮好懂'],['佛手柑','柔和的柑橘香'],['埃及天竺葵','玫瑰般的花香'],['玫瑰','濃郁花香，一滴就好']],r:{t:'擴香',o:[['野橘',2],['埃及天竺葵',1]],d:'早上拉開窗簾時一起開，30 分鐘就好。'},h:['跟信任的人說一說','白天曬十五分鐘太陽','一天只訂一件小事完成'],w:['低落、對什麼都沒興趣，持續超過兩週','吃不下、睡不著，或一直想睡','覺得活著很累，或出現傷害自己的念頭，請馬上打 1925']},
+{n:'疲倦、沒辦法專心',g:'心情',k:'疲倦 疲勞 累 很累 沒精神 想睡 專心 注意力 分心 恍神 倦怠 腦霧',v:0,e:'清新的香氣會讓人覺得醒一點，但沒有可靠證據能消除疲勞。',s:[],
+o:[['檸檬','明亮乾淨，適合書桌'],['馬鞭草酮迷迭香','俐落的香草味，適合早上'],['薄荷','清涼感最強，一滴就好'],['葡萄柚','輕快的果香']],r:{t:'擴香',o:[['檸檬',2],['馬鞭草酮迷迭香',1]],d:'工作開始時開 30 分鐘，下午四點以後就不要用。'},h:['先補一杯水','起來走動五分鐘','午睡不要超過三十分鐘'],w:['休息後還是累，持續超過兩週','體重莫名下降、發燒或盜汗','走幾步就喘，或臉色很蒼白']},
+{n:'頭脹、頭緊緊的',g:'頭',k:'頭痛 頭脹 頭緊 偏頭痛 頭疼 太陽穴 頭暈腦脹 頭很重',v:2,e:'薄荷油擦額頭和太陽穴，對「緊縮型頭痛」有臨床試驗支持。但研究用的是 10% 的藥用製劑，跟自己稀釋的精油不同，不要自己調到那麼濃。',s:['head'],
+o:[['薄荷','清涼感明顯，稀釋到 1% 擦太陽穴外側，離眼睛遠一點'],['薰衣草','不想要涼感時，用聞的'],['馬鬱蘭','擦在後頸和肩膀，慢慢按']],r:{t:'按摩',ml:10,o:[['薄荷',1],['薰衣草',1]],d:'沾一點點擦在太陽穴外側和後頸。摸過後先洗手，不要揉眼睛。'},h:['先喝水、休息眼睛','熱敷肩頸十五分鐘','記下發作時間和吃了什麼'],w:['突然發生、這輩子最痛的頭痛，請打 119','合併發燒、脖子僵硬、手腳無力、說話不清，請打 119','撞到頭之後才開始痛','一個月痛超過四天，或常要吃止痛藥'],x:'偏頭痛的人可能被味道誘發，不舒服就馬上停。'},
+{n:'鼻塞',g:'呼吸',k:'鼻塞 感冒 流鼻水 鼻子不通 過敏 鼻過敏 鼻竇 打噴嚏',v:1,e:'薄荷醇會讓你「覺得」比較通，但試驗量到的鼻腔通氣量沒有改變。舒服一點是真的，鼻子變通不是。',s:['nose','cold'],
+o:[['尤加利','經典的清涼葉香'],['羅文莎葉','比尤加利柔和'],['薄荷','涼感最強，一滴就好'],['冷杉','森林感，味道不刺激']],r:{t:'擴香',o:[['羅文莎葉',1],['冷杉',2]],d:'開 30 分鐘，房間要通風。不要用熱水蒸臉，容易燙傷。'},h:['用生理食鹽水洗鼻','睡覺時把頭墊高','保持室內濕度'],w:['超過十天沒好，或好了又變嚴重','發高燒、臉很痛、流黃綠色鼻涕','喘、呼吸有咻咻聲，請立刻就醫']},
+{n:'咳嗽、喉嚨不舒服',g:'呼吸',k:'咳嗽 喉嚨痛 喉嚨癢 喉嚨乾 有痰 沙啞 痰',v:0,e:'沒有足夠證據說聞精油能止咳。味道太濃反而可能刺激氣管、咳得更厲害。',s:[],
+o:[['乳香','最不刺激的選擇，輕輕聞'],['冷杉','清淡的森林味'],['羅文莎葉','只滴一滴，不舒服就停']],r:{t:'擴香',o:[['乳香',2]],d:'開 20–30 分鐘。只要一聞就想咳，請馬上關掉。'},h:['溫水小口喝','滿一歲以上可以喝蜂蜜水','遠離菸味和油煙'],w:['咳超過三週','咳血、胸痛、喘不過氣，請立刻就醫','吞口水都痛、張不開嘴，請立刻就醫']},
+{n:'肩頸緊繃',g:'肩頸',k:'肩膀 肩頸 脖子 僵硬 落枕 肩膀痛 脖子痛 痠 緊 背痛 腰痠 久坐 五十肩',v:1,e:'按摩本身就能讓人放鬆。精油多加了多少效果，目前還不清楚。',s:['essent'],
+o:[['馬鬱蘭','溫暖香草，肩頸油的主角'],['薰衣草','溫和，晚上用也適合'],['印度乳香','清爽樹脂，讓油不膩'],['生薑','聞起來溫熱'],['快樂鼠尾草','下班後的放鬆香氣']],r:{t:'按摩',ml:30,o:[['馬鬱蘭',2],['薰衣草',2],['印度乳香',2]],d:'搓熱手掌，從後頸往肩膀慢慢推五分鐘。'},h:['每小時站起來動一動','熱敷十五分鐘','把螢幕抬到眼睛高度'],w:['手麻、手沒力，或痛一路傳到手臂','跌倒或撞到之後才痛','左肩或下巴痛，還冒冷汗、胸口悶，請打 119']},
+{n:'運動後肌肉痠痛',g:'腿',k:'痠痛 肌肉痠痛 運動 鐵腿 抽筋 拉傷 腿痠 關節 膝蓋',v:0,e:'薄荷會帶來涼感，暫時轉移注意力，但沒有可靠證據能讓肌肉恢復更快。',s:[],
+o:[['薄荷','涼涼的感覺最明顯'],['杜松漿果','清冽木香，運動後很清爽'],['馬鬱蘭','晚上按摩用'],['生薑','聞起來溫熱']],r:{t:'按摩',ml:30,o:[['馬鬱蘭',3],['杜松漿果',2],['薄荷',1]],d:'運動完隔天再按，力道輕一點。拉傷、紅腫的地方不要按。'},h:['剛受傷先冰敷，不要按摩','慢走讓血液流動','睡飽、吃夠蛋白質'],w:['腫得很厲害，或完全不能踩地','只有一條腿又腫又痛又熱，請立刻就醫','尿變成茶色，請立刻就醫'],x:'冬青、樺樹、白樺樹皮、舒緩復方的味道像痠痛貼布，但都含水楊酸甲酯，風險比較高，所以沒有列入推薦。'},
+{n:'腿腳沉重、水腫',g:'腿',k:'水腫 浮腫 腿腫 腳腫 久站 靜脈曲張 腿重 腳痠',v:0,e:'往上推的按摩和抬腿會舒服一點，精油本身沒有證據能消水腫。',s:[],
+o:[['絲柏','清爽針葉木，常放在腿部油'],['杜松漿果','跟絲柏很搭'],['葡萄柚','輕快果香，擦完不要曬太陽']],r:{t:'按摩',ml:30,o:[['絲柏',3],['杜松漿果',2]],d:'從腳踝往膝蓋輕輕推，靜脈曲張的地方不要按。'},h:['抬腿十五分鐘，高過心臟','吃清淡一點','久站時踮腳尖動一動'],w:['只有一條腿突然腫、痛、熱，可能是血栓，請立刻就醫，不要按摩','腳腫又會喘','按下去凹痕很久才回來，或臉也腫']},
+{n:'手腳冰冷',g:'腿',k:'手腳冰冷 怕冷 手冷 腳冷 冰冷 四肢冰冷',v:0,e:'生薑的香氣讓人覺得暖，但沒有證據能改善循環。搓熱和泡腳比較實際。',s:[],
+o:[['生薑','溫熱的薑香'],['馬鬱蘭','溫暖香草'],['野橘','甜甜的，讓薑味柔和']],r:{t:'按摩',ml:30,o:[['生薑',2],['馬鬱蘭',2]],d:'泡完腳擦乾，再擦在腳底和小腿。'},h:['溫水泡腳十五分鐘，水溫不超過 40 度','穿襪子睡','動一動大腿肌肉'],w:['手指變白、變紫，會麻或痛','只有一邊手腳冰冷','合併很累、體重增加、掉髮']},
+{n:'脹氣、消化不順',g:'肚子',k:'脹氣 消化不良 胃脹 肚子脹 便秘 吃太飽 胃 打嗝 肚子不舒服 腸胃 拉肚子 腹瀉 胃痛 肚子痛',v:0,e:'研究有效的是吞服的腸溶薄荷膠囊，屬於不同產品。聞香或擦肚子沒有可靠證據，也千萬不要把精油喝下去。',s:['essent'],
+o:[['甜茴香','甘草甜，飯後很合適'],['生薑','溫熱的薑香'],['野橘','清新解膩'],['薄荷','涼感，一滴就好']],r:{t:'按摩',ml:30,o:[['甜茴香',2],['生薑',2],['野橘',2]],d:'飯後一小時，順時針輕揉肚子。擦過的地方不要曬太陽。'},h:['飯後慢走十五分鐘','吃慢一點，少喝氣泡飲料','記下吃什麼會脹'],w:['劇烈腹痛，或肚子硬得像木板，請立刻就醫','吐血、黑便、血便，請立刻就醫','體重莫名下降，或便秘腹瀉超過兩週']},
+{n:'想吐、暈車',g:'肚子',k:'噁心 想吐 暈車 暈船 暈機 反胃 孕吐 嘔吐',v:1,e:'手術後噁心的研究結果不一致，效果可能跟安慰劑差不多。暈車、孕吐更沒有定論。',s:['nausea'],
+o:[['生薑','溫熱薑香，暈車時很多人喜歡'],['檸檬','清新，比較不會更想吐'],['薄荷','涼涼的，一滴就好']],r:{t:'聞香',o:[['生薑',1],['檸檬',1]],d:'滴在紙巾，裝夾鏈袋帶著。想吐時離鼻子十公分輕輕聞。'},h:['看遠方，坐前座','開窗吹風','小口喝水'],w:['一直吐、喝不下水，或尿很少','吐血，或劇烈頭痛、腹痛，請立刻就醫','懷孕時吐到吃不下，請找產檢醫師']},
+{n:'經期悶痛',g:'下腹',k:'經痛 生理痛 月經 經期 mc 悶痛 子宮 經前',v:2,e:'多項臨床試驗整理後，加精油的腹部按摩，疼痛降得比只用基底油多。研究規模多半不大。',s:['dys'],
+o:[['薰衣草','經痛研究最常用的一支'],['快樂鼠尾草','草本茶香，常跟薰衣草一起用'],['玫瑰','也有相關研究，香氣濃'],['馬鬱蘭','溫暖香草']],r:{t:'按摩',ml:30,o:[['薰衣草',3],['快樂鼠尾草',2],['馬鬱蘭',1]],d:'搓熱手，在下腹順時針輕按十分鐘。'},h:['熱敷下腹','伸展、慢走','需要止痛藥時，先問藥師哪一種適合你'],w:['痛到不能上班上課，或止痛藥沒用','經痛一年比一年嚴重','可能懷孕卻劇烈腹痛或出血，請立刻就醫']},
+{n:'更年期潮熱、煩躁',g:'下腹',k:'更年期 潮熱 熱潮紅 盜汗 停經',v:0,e:'目前證據不足。香氣可以幫忙放鬆，但潮熱有其他更有效的方法，婦產科醫師能幫你。',s:['nccihL'],
+o:[['埃及天竺葵','玫瑰般的花香'],['薰衣草','晚上用'],['苦橙葉','清爽安靜'],['佛手柑','柔和柑橘，用聞的']],r:{t:'擴香',o:[['埃及天竺葵',1],['苦橙葉',2]],d:'晚上開 30 分鐘。潮熱發作時先開窗、喝涼水。'},h:['洋蔥式穿搭，方便脫','少喝酒、少吃辣','規律運動'],w:['影響睡眠或生活','停經後又出血，請盡快看婦產科','有乳癌等病史，用精油前先問醫師']},
+{n:'皮膚乾燥',g:'皮膚',k:'乾燥 乾癢 脫皮 粗糙 皮膚乾 細紋 保養 龜裂',v:0,e:'真正幫皮膚鎖水的是基底油和乳液。精油只負責香氣，濃度越低越好。',s:[],
+o:[['乳香','清亮樹脂，保養油常客'],['東印度檀香','安靜木香'],['薰衣草','溫和花草香'],['玫瑰','一滴就很香']],r:{t:'按摩',ml:30,o:[['乳香',2],['東印度檀香',1]],d:'洗完澡皮膚還有點濕時擦。只擦身體，臉部不加精油也可以。'},h:['洗澡水不要太燙','三分鐘內擦乳液','多喝水'],w:['又紅又癢、抓到破皮或流水','範圍越來越大','起水泡或會痛'],x:'濕疹、異位性皮膚炎的人不要擦精油，容易更癢。'},
+{n:'長痘痘',g:'皮膚',k:'痘痘 青春痘 粉刺 痤瘡 冒痘 爛痘 面皰',v:2,e:'少量研究認為 5% 的茶樹凝膠可能有幫助，但還需要更多研究。那是調好的產品，不是原液。',s:['tea','mayo'],
+o:[['茶樹','稀釋到 1%，只點在痘痘上'],['薰衣草','想要溫和香氣時搭配']],r:{t:'按摩',ml:10,o:[['茶樹',2]],d:'用棉花棒點在痘痘上，一天一次。先在手臂試 24 小時。'},h:['溫和洗臉，一天兩次就好','不要擠','選標示不致粉刺的保養品'],w:['又大又痛的硬塊','留下疤痕或黑印','用了四到八週沒有改善，請看皮膚科']},
+{n:'香港腳',g:'皮膚',k:'香港腳 腳癢 足癬 黴菌 腳臭 灰指甲',v:1,e:'少量研究說茶樹乳膏可能減輕症狀，但看起來比不上抗黴菌藥。灰指甲則沒有好證據。',s:['tea','mayo'],
+o:[['茶樹','稀釋後擦在趾縫，破皮就不要用']],r:{t:'按摩',ml:10,o:[['茶樹',2]],d:'洗腳擦乾，趾縫也要乾，再薄薄擦一層。'},h:['藥局的抗黴菌藥膏更有效','襪子每天換','鞋子輪流穿、讓它乾'],w:['有糖尿病，腳上任何問題都要直接看醫生','破皮、紅腫、流膿','擦藥兩到四週沒有好']},
+{n:'蚊蟲叮咬',g:'皮膚',k:'蚊子 蚊蟲 叮咬 被咬 癢 蟲咬 小黑蚊',v:0,e:'證據不足。冰敷和止癢藥膏比較可靠。',s:['tea'],
+o:[['薰衣草','稀釋後點一點，香氣溫和'],['茶樹','稀釋後點一點，乾淨藥草味']],r:{t:'按摩',ml:10,o:[['薰衣草',2]],d:'先冰敷十分鐘，再點一點。抓破了就不要擦。'},h:['冰敷十分鐘','用肥皂洗乾淨','剪短指甲，避免抓破'],w:['嘴唇或眼睛腫、喘、全身起疹子，請打 119','紅腫熱痛一直擴大','被虎頭蜂或很多隻蜂叮到，請立刻就醫']},
+{n:'頭皮癢、頭皮屑',g:'頭',k:'頭皮屑 頭皮癢 頭皮 掉髮 出油 頭髮',v:1,e:'有一項研究用含 5% 茶樹的洗髮精四週，頭皮屑減少。那是調好的產品，不要把原液倒在頭上。掉髮沒有可靠證據。',s:['mayo'],
+o:[['茶樹','加進洗髮精，當次使用'],['馬鞭草酮迷迭香','俐落香草味'],['雪松','安靜木香']],r:{t:'洗髮',ml:10,o:[['茶樹',2]],d:'取 10 毫升洗髮精，加 2 滴，搓勻洗一次。閉好眼睛，停三分鐘沖乾淨。'},h:['藥局的抗屑洗髮精','水溫不要太燙','洗完把頭皮吹乾'],w:['頭皮又紅又厚、流湯','一塊一塊掉髮','擴散到眉毛、耳朵']}
+];
+// 緊急與不適合：先比對這裡，符合就不推薦精油
+const X=[
+{t:'mind',k:'自殺 想死 不想活 活不下去 傷害自己 自殘 自傷 輕生 結束生命 死了算了 想消失 活著累 活著沒意思 撐不下去'},
+{t:'er',k:'胸痛 胸悶 胸口痛 胸口悶 呼吸困難 喘 呼吸不過來 呼吸不順 不能呼吸 心臟痛 胸部痛 胸口 中風 嘴歪 臉歪 說話不清 口齒不清 半邊無力 手腳無力 昏倒 暈倒 昏迷 抽搐 癲癇發作 吐血 咳血 血便 黑便 大出血 心臟病 心肌梗塞 最痛的頭痛 劇烈頭痛 突然頭痛 劇烈腹痛 嘴唇腫 喉嚨腫 舌頭腫 休克 懷孕出血 視力模糊 看不清楚'},
+{t:'po',k:'誤食 喝到 喝了精油 吃到精油 吞到 吞了 噴到眼睛 進眼睛 弄到眼睛'},
+{t:'dr',k:'發燒 發高燒 高燒 癌 腫瘤 高血壓 血壓 糖尿病 血糖 憂鬱症 躁鬱 帶狀皰疹 皮蛇 濕疹 異位性 蜂窩性 傷口 燙傷 燒傷 感染 發炎 流膿 新冠 流感 肺炎 尿道 膀胱 陰道 結石 痛風 甲狀腺 心律不整 耳朵痛 中耳炎 牙痛 眼睛痛 骨折 性病 失智 耳鳴 暈眩 眩暈 手麻 腳麻 麻木 沒力 無力'}];
+// 元舒示範：c 裁切框 [x,y,w,h]（原圖 1536×1024），d 按壓點，a 推的方向，o 順時針畫圈 [cx,cy,r]，p 紙巾位置 [x,y,鼻尖x]，t 步驟
+const LF=[395,5,290,240],RF=[850,5,290,240];
+const SN=['滴 1 滴在紙巾，拿在鼻子前十公分','慢慢吸氣，數到四','慢慢吐氣，數到六，重複五次'];
+const DM={
+'睡不好':{c:LF,p:[432,140,523],t:['睡前坐好，滴 1 滴在紙巾','離鼻子十公分，吸氣數到四','吐氣數到六，做五次就放下，去睡覺']},
+'緊張、靜不下來':{c:RF,p:[1092,140,1000],t:SN},
+'心情低落':{c:RF,p:[1092,140,1000],t:['早上打開窗簾，站在光裡','紙巾離鼻子十公分，輕輕聞','喜歡就多聞幾次，不喜歡就換一支']},
+'疲倦、沒辦法專心':{c:LF,p:[432,140,523],t:['先喝幾口水，坐直','紙巾離鼻子十公分，聞兩三次','收起來，站起來走一走']},
+'頭脹、頭緊緊的':{c:[100,5,240,199],d:[[179,88],[261,88]],t:['指腹沾一點點，擦在太陽穴外側，離眼睛兩指寬','輕輕畫小圈十下，不要用力壓','馬上洗手，不要揉眼睛']},
+'鼻塞':{c:LF,p:[432,140,523],t:['滴 1 滴在紙巾，離鼻子十公分','正常呼吸，聞一兩分鐘','不要塞進鼻孔，也不要擦在鼻子下面']},
+'咳嗽、喉嚨不舒服':{c:RF,p:[1092,140,1000],t:['滴 1 滴在紙巾，拿遠一點','輕輕聞，不要大口吸','想咳就馬上拿開，去喝溫水']},
+'肩頸緊繃':{c:[1185,85,260,215],a:['M1296 160Q1288 186 1238 200','M1334 160Q1342 186 1392 200'],d:[[1262,196],[1368,196]],t:['搓熱雙手，倒一點油在掌心','從後頸往肩膀外側慢慢推，十次','停在肩膀最緊的地方，輕按五秒再放開']},
+'運動後肌肉痠痛':{c:[90,560,260,215],a:['M180 690Q170 650 174 606','M260 690Q270 650 266 606'],t:['從膝蓋上方開始','手掌貼著大腿，往上慢慢推十次','痛的地方跳過，不要硬壓']},
+'腿腳沉重、水腫':{c:[90,715,260,215],a:['M183 905Q174 830 178 752','M257 905Q266 830 262 752'],t:['先坐下，把腳抬高','從腳踝往膝蓋，輕輕往上推十次','只往上推，不要來回搓，浮起的血管跳過']},
+'手腳冰冷':{c:[90,809,260,215],d:[[186,962],[256,962]],a:['M176 935Q172 900 176 862','M264 935Q268 900 264 862'],t:['泡完腳擦乾，趾縫也要乾','搓熱雙手，按腳背和腳底一分鐘','從腳踝往小腿推，再穿上襪子']},
+'脹氣、消化不順':{c:[90,275,260,215],o:[220,395,46],t:['飯後一小時，躺下或坐著放鬆','以肚臍為中心，順時針慢慢畫圈','輕輕的就好，畫三分鐘，會痛就停']},
+'想吐、暈車':{c:LF,p:[432,140,523],t:['出門前滴在紙巾，放進夾鏈袋','想吐時打開，離鼻子十公分','眼睛看遠方，輕輕聞兩三次']},
+'經期悶痛':{c:[90,335,260,215],o:[220,455,34],t:['搓熱雙手，倒一點油在掌心','在下腹順時針慢慢畫圈，輕輕的','按十分鐘，再放上熱敷袋，油要先擦掉']},
+'更年期潮熱、煩躁':{c:RF,p:[1092,140,1000],t:['先開窗，喝幾口涼水','紙巾離鼻子十公分，輕輕聞','吐氣拉長，做五次']},
+'皮膚乾燥':{c:[10,300,260,215],a:['M95 488Q100 420 120 345'],t:['洗完澡，皮膚還有點濕','從手腕往手肘，順著推開','薄薄一層就好，小腿也可以這樣擦']},
+'長痘痘':{c:[100,5,240,199],d:[[197,120],[246,128]],t:['洗完臉擦乾','棉花棒沾一點，只點在痘痘上','不要整臉擦，離眼睛和嘴唇遠一點']},
+'香港腳':{c:[90,809,260,215],d:[[172,985],[190,990],[250,990],[268,985]],t:['洗腳後擦乾，趾縫也要乾','用棉花棒，薄薄擦在趾縫','等它乾再穿襪子，手要洗乾淨']},
+'蚊蟲叮咬':{c:[180,330,260,215],d:[[340,440]],t:['先冰敷十分鐘','棉花棒沾一點，點在叮咬處','抓破了就不要擦']},
+'頭皮癢、頭皮屑':{c:[1195,5,240,199],d:[[1286,42],[1344,42],[1296,120],[1334,120]],t:['先把 2 滴加進洗髮精搓勻','放下頭髮，用指腹按頭皮，不用指甲','閉好眼睛，停三分鐘，沖乾淨']}
+};
+
+{
+const $=i=>document.getElementById(i),E=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const CC={花香:'#c2416b',柑橘:'#f6a81c',木質:'#7b4a2c',草本:'#1e6145',香料:'#b13e1c'},by=Object.fromEntries(S.map(s=>[s.n,s]));
+let cond=new Set,list=[],cur=null,mode='',zone='',word='';
+const bottle=n=>{const c=CC[O[n].c],L=n.length<=3?[n]:[n.slice(0,Math.ceil(n.length/2)),n.slice(Math.ceil(n.length/2))],f=Math.min(52,150/Math.max(...L.map(x=>x.length)));return `<svg class="bt" viewBox="0 0 200 392" aria-hidden="true"><rect x="64" y="8" width="72" height="84" rx="8" fill="#1c1613"/><path d="M78 16V84M92 16V84M106 16V84M120 16V84" stroke="#4b413b" stroke-width="3"/><path d="M72 92H128V112C128 124 184 124 184 164V366Q184 388 162 388H38Q16 388 16 366V164C16 124 72 124 72 112Z" fill="url(#gl)"/><rect x="16" y="190" width="168" height="152" fill="#fffaf0"/><rect x="16" y="190" width="168" height="24" fill="${c}"/>${L.map((t,i)=>`<text x="100" y="${280+(i-(L.length-1)/2)*f*1.2}" dy=".34em" text-anchor="middle" font-size="${f}" font-weight="900" fill="#1f1738" font-family="Noto Sans TC,sans-serif">${t}</text>`).join('')}<path d="M32 176V370" stroke="#fff" stroke-width="8" stroke-linecap="round" opacity=".3"/></svg>`};
+const Z=[['頭',36,'r','頭',250,55],['呼吸',72,'l','鼻子、喉嚨',212,128],['肩頸',98,'r','肩頸',305,198],['心情',128,'l','心情',200,245],['肚子',180,'r','肚子',235,352],['下腹',232,'l','下腹',208,455],['睡眠',236,'r','睡眠'],['皮膚',300,'l','皮膚',92,540],['腿',392,'r','腿、手腳',262,765]];
+const man=()=>{document.querySelectorAll('#man button').forEach(b=>b.remove());
+ $('ln').innerHTML=Z.filter(z=>z[4]).map(([,y,s,,a,b])=>{const X=81+(a-30)*.521,Y=(b-10)*.52;return `<path d="M${s==='r'?300:60} ${y}L${X} ${Y}" stroke="#4a3791" stroke-width="1.8" stroke-dasharray="1 5" stroke-linecap="round"/><circle cx="${X}" cy="${Y}" r="5.5" fill="#ffd23f" stroke="#4a3791" stroke-width="2"/>`}).join('');
+ $('man').insertAdjacentHTML('beforeend',Z.map(([z,y,s,t])=>`<button data-z="${z}" aria-pressed="${zone===z}" style="top:${y/520*100}%;${s==='r'?'right':'left'}:0">${t}</button>`).join(''))};
+const demo=n=>{const m=DM[n],[x,y,w,h]=m.c,k=w/260,c='#c2185b';let g='';
+ for(const q of m.a||[])g+=`<path d="${q}" stroke="#fff" stroke-width="${9*k}" stroke-linecap="round" fill="none"/><path class="fl" d="${q}" stroke="${c}" stroke-width="${5*k}" stroke-linecap="round" fill="none" marker-end="url(#ar)"/>`;
+ if(m.o){const[a,b,q]=m.o,e=`M${a-q*.5} ${b-q*.866}A${q} ${q} 0 1 1 ${a-q*.94} ${b-q*.34}`;g+=`<path d="${e}" stroke="#fff" stroke-width="9" stroke-linecap="round" fill="none"/><path class="fl" d="${e}" stroke="${c}" stroke-width="5" stroke-linecap="round" fill="none" marker-end="url(#ar)"/>`}
+ for(const[a,b]of m.d||[])g+=`<circle class="pu" cx="${a}" cy="${b}" r="${10*k}" fill="${c}" opacity=".3"/><circle cx="${a}" cy="${b}" r="${5*k}" fill="${c}" stroke="#fff" stroke-width="${2*k}"/>`;
+ if(m.p){const[a,b,f]=m.p,q=f>a?1:-1;g+=`<g transform="translate(${a} ${b}) scale(${q} 1)"><path d="M-26 -30L6 -36L14 16L-18 24Z" fill="#fff" stroke="#4a3791" stroke-width="2" stroke-linejoin="round"/><path d="M-8 -20C-1 -10 2 -6 2 -1A9 9 0 0 1 -16 -1C-16 -6 -14 -11 -8 -20Z" fill="#ffd23f" stroke="#4a3791" stroke-width="2"/>${[0,1,2].map(i=>`<path class="wv" style="animation-delay:${i*.35}s" d="M${22+i*4} ${-20+i*12}q9 -7 18 0t18 0" stroke="${c}" stroke-width="3.2" stroke-linecap="round" fill="none"/>`).join('')}</g>`}
+ return `<figure class="dm"><div class="dv" style="aspect-ratio:${w}/${h};background-size:${1536/w*100}% ${1024/h*100}%;background-position:${x/(1536-w)*100}% ${y/(1024-h)*100}%"><svg viewBox="${x} ${y} ${w} ${h}" role="img" aria-label="元舒示範：${E(m.t.join('，'))}"><defs><marker id="ar" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="3.4" markerHeight="3.4" orient="auto"><path d="M0 0L10 5L0 10Z" fill="${c}"/></marker></defs>${g}</svg></div><figcaption><b>元舒示範${m.p?'怎麼聞':'怎麼做'}</b><ol>${m.t.map(t=>`<li>${E(t)}</li>`).join('')}</ol>${m.o||m.a&&/肩頸/.test(n)?'<small>圖上隔著衣服只是標出位置，油要擦在皮膚上，不要沾到衣服。</small>':''}</figcaption></figure>`};
+const cg=()=>$('cg').innerHTML=Object.entries(C).map(([k,t])=>`<button data-c="${k}" aria-pressed="${cond.has(k)}">${t}</button>`).join('');
+const bad=n=>[...cond].filter(k=>O[n].no.includes(k));
+const TEL=a=>`<div class="tel">${a.map(([t,n])=>`<a href="tel:${n.replace(/-/g,'')}">${t} ${n}</a>`).join('')}</div>`;
+const STOP={
+mind:()=>`<div class="al er sf"><h2>謝謝你願意打出來</h2><p style="margin-top:10px">你現在的感受很重要，這不是精油能處理的，也不需要一個人撐。請現在就跟人說說話：打 1925 安心專線，24 小時免費。如果你可能馬上會有危險，請打 119，或請身邊的人過來陪你。</p>${TEL([['安心專線','1925'],['緊急','119']])}</div>`,
+er:()=>`<div class="al er"><h2>先不要用精油，請打 119</h2><p style="margin-top:10px">你輸入的「${E(word)}」可能是緊急狀況。不要自己開車，請身邊的人陪著你，把開始的時間記下來。</p>${TEL([['緊急','119']])}</div>`,
+po:()=>`<div class="al er"><h2>精油吃到或進眼睛</h2><ul><li>吃到了：不要催吐，把瓶子拿著，立刻打毒藥物諮詢中心。</li><li>進眼睛：用清水沖至少十五分鐘，再去看眼科。</li><li>昏睡、抽搐、一直咳或喘：打 119。</li></ul>${TEL([['毒藥物諮詢','02-2871-7121'],['緊急','119']])}</div>`,
+dr:()=>`<div class="al"><h2>這個請交給醫生</h2><p style="margin-top:10px">「${E(word)}」需要先找出原因，用精油可能會耽誤或刺激，所以這裡不推薦。請先看診，也可以問醫師平常能不能擴香。</p></div>`};
+const EV=['證據不足','研究結果不一致','有一些人體研究'];
+function card(s){
+ const ok=s.o.filter(([n])=>!bad(n).length),no=s.o.filter(([n])=>bad(n).length),baby=cond.has('B'),r=s.r,rok=!r.o.some(([n])=>bad(n).length),need=[...cond].filter(k=>k!=='D'),only=cond.has('P')||cond.has('K')||cond.has('S')||cond.has('G')||cond.has('E')||cond.has('A');
+ const warn=`<div class="al"><h3>有這些情形，請看醫生</h3><ul>${s.w.map(x=>`<li>${E(x)}</li>`).join('')}</ul></div>`;
+ const help=`<div><h3>不用精油也有幫助</h3><ul class="hp" style="margin-top:6px">${(baby||cond.has('K')?[]:s.h).map(x=>`<li>${E(x)}</li>`).join('')||'<li>孩子的照顧方式跟大人不同，請直接問小兒科醫師或藥師。</li>'}</ul></div>`;
+ if(baby)return `<h2>${s.n}</h2><div class="rs"><div class="al"><h3>未滿 2 歲，請不要用精油</h3><p>擴香和塗抹都不要。薄荷、尤加利、樟腦這類成分，可能讓嬰幼兒抽搐或呼吸變慢。請直接問小兒科醫師。</p></div>${warn}</div>`;
+ return `<h2>${s.n}</h2><div class="rs g"><div class="col">
+<div class="ev"><i aria-hidden="true">${[0,1,2].map(i=>`<s class="${i<=s.v?'f':''}"></s>`).join('')}</i><b>${EV[s.v]}</b><p>${E(s.e)}</p>${s.s.length?`<small>資料：${s.s.map(k=>`<a href="${SRC[k][1]}" target="_blank" rel="noopener">${SRC[k][0]}</a>`).join('、')}</small>`:''}</div>
+${need.length?`<div class="al"><h3>你勾了「${need.map(k=>C[k]).join('、')}」</h3><p>下面留下的只適合短時間聞香，不要塗在皮膚上。使用前請先問醫師或藥師。</p></div>`:''}${cond.has('D')?'<div class="al"><h3>家裡有貓狗</h3><p>貓狗代謝精油的能力跟人不同，尤其是貓。擴香時請讓牠離開房間，擦過的地方不要讓牠舔。</p></div>':''}
+${ok.length?`<div><h3>可以試的精油</h3><ul class="ol">${ok.map(([n,w])=>{const o=O[n];return `<li>${bottle(n)}<div><h3>${n}</h3><p>${E(only?o.t:w)}</p><small>${E(only?'':o.t+'。')}塗抹上限 ${o.cap}%${only?'，但你的狀況請先只用聞的':''}</small>${o.sun&&!only?'<small class="sun">擦過的地方 12–18 小時內不要曬太陽</small>':''}${o.n?`<small>${E(o.n)}</small>`:''}</div></li>`}).join('')}</ul></div>`:'<div class="al"><h3>你的狀況，這裡沒有適合的精油</h3><p>先試試不用精油的方法，或問醫師、藥師。</p></div>'}
+${no.length?`<p class="no"><b>已經拿掉：</b>${no.map(([n])=>`${n}（${bad(n).map(k=>C[k]).join('、')}）`).join('、')}</p>`:''}${s.x?`<p class="no">${E(s.x)}</p>`:''}</div>
+<div class="col">${rok&&!(only&&r.ml)?demo(s.n)+`<div class="rc"><p style="font-weight:700">${{擴香:'擴香，一次的量',聞香:'滴在紙巾上聞',按摩:`塗抹，加進 ${r.ml} 毫升基底油`,洗髮:`加進 ${r.ml} 毫升洗髮精`}[r.t]}</p><h3>先從這個做法開始</h3><div class="dr">${r.o.map(([n,k])=>`<div><span>${n}</span><span>${k} 滴</span></div>`).join('')}</div><p>${E(r.d)}</p></div>`:''}${warn}${help}</div></div>`}
+function draw(){man();cg();$('ch').hidden=list.length<2;$('ch').innerHTML=list.map(n=>`<button data-s="${n}" aria-pressed="${n===cur}">${n}</button>`).join('');
+ $('res').innerHTML=mode==='none'?`<h2>找不到「${E(word)}」</h2><p style="margin-top:10px">換個簡單的說法試試，例如「頭痛」「脹氣」「睡不著」，或點上面的身體部位。如果很不舒服，請直接看醫生。</p>`:mode?STOP[mode]():card(by[cur]);
+ $('all').innerHTML=S.map(s=>`<button data-s="${s.n}" data-j="1">${s.n}</button>`).join('')}
+// 先查緊急字，再比對症狀；整句話也可以，會列出所有符合的
+const nz=t=>t.toLowerCase().replace(/[\s，。、！？,.!?~～]|有點|有一點|一直|最近|覺得|感覺|非常|常常|好|很|都|也|的|了|會|我|悶悶/g,m=>m==='悶悶'?'悶':'');
+function find(t){word=t.trim();if(!word)return;zone='';const x=nz(word)||word;
+ for(const g of X){const h=g.k.split(' ').find(k=>x.includes(nz(k)));if(h){mode=g.t;list=[];if(g.t!=='mind')word=h;return done()}}
+ const r=S.map(s=>{let v=0;for(const k0 of[...s.n.split(/[、，]/),...s.k.split(' ')]){const k=nz(k0);if(!k)continue;if(x.includes(k))v+=k.length;else if(x.length>1&&k.includes(x))v+=1}return[v,s.n]}).filter(a=>a[0]).sort((a,b)=>b[0]-a[0]).slice(0,5).map(a=>a[1]);
+ mode=r.length?'':'none';list=r;if(r.length)cur=r[0];done()}
+const done=()=>{draw();$('out').scrollIntoView()};
+$('go').addEventListener('click',()=>{$('q').blur();find($('q').value)});
+$('q').addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.isComposing){e.target.blur();find(e.target.value)}});
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+ if(d.z){zone=d.z;mode='';list=S.filter(s=>s.g===zone).map(s=>s.n);cur=list[0];done()}
+ else if(d.c){cond.has(d.c)?cond.delete(d.c):cond.add(d.c);draw()}
+ else if(d.s){mode='';cur=d.s;if(d.j){list=[];zone='';done()}else draw()}});
+const hot=self.claude?.hot;hot?.snapshot?.(()=>({q:$('q').value,cond:[...cond],list,cur,mode,zone,word}));
+const start=d=>{cond=new Set(d?.cond||[]);list=d?.list||[];cur=by[d?.cur]?d.cur:'睡不好';mode=d?.mode||'';zone=d?.zone||'';word=d?.word||'';if(d?.q)$('q').value=d.q;draw()};
+hot?.ready?hot.ready(start):start(hot?.data);
+}
+</script><script src="home.js?v=3"></script></body></html>
