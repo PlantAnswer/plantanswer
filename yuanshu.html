@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>元舒帶你做｜一日三刻的香氣按摩｜植物有解</title>
+<meta name="description" content="早晨、飯後、睡前，跟著元舒一步一步做：油抹在哪裡、手往哪個方向推、怎麼慢慢聞。">
+<meta name="theme-color" content="#344538">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;500;600&family=Noto+Sans+TC:wght@300;400;500&family=Jost:wght@300;400&family=Cormorant+Garamond:ital,wght@1,300;1,400&display=swap">
+<style>
+/* 真元草本 CIS：本草墨綠為主色，宣紙米白、溫潤木棕為輔，印泥朱只用在印章 */
+:root{--herb:#344538;--herb-d:#26332A;--paper:#F8F3EB;--card:#FFFCF6;--ink:#3D3532;--ink-2:#6F625B;--rule:#E3D7CB;--umber:#AB795D;--wood-l:#D9B9A4;--seal:#A8463E;
+ --serif:"Noto Serif TC","Songti TC","PMingLiU",serif;--sans:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;--latin:"Jost","Futura","Helvetica Neue",sans-serif;--display:"Cormorant Garamond",Georgia,serif;color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 16px/1.9 var(--sans);-webkit-font-smoothing:antialiased}
+h1,h2,h3,p{margin:0}h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.4}
+a{color:inherit}
+:focus-visible{outline:1.5px solid var(--umber);outline-offset:4px}
+.wrap{max-width:1180px;margin:0 auto;padding-inline:20px}
+.latin{font-family:var(--display);font-style:italic;font-weight:300;letter-spacing:.01em}
+.seal{display:inline-grid;place-items:center;width:30px;height:30px;background:var(--seal);color:var(--paper);font:11px/1.05 var(--serif);text-align:center;border-radius:2px;flex-shrink:0}
+
+.bar{position:sticky;top:0;z-index:20;background:var(--herb);color:var(--paper);border-bottom:1px solid var(--herb-d)}
+.bar .wrap{height:72px;display:flex;align-items:center;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand b{font:500 20px var(--serif);letter-spacing:.24em;white-space:nowrap}
+.brand small{font:11px var(--latin);letter-spacing:.2em;color:var(--wood-l)}
+.back{margin-left:auto;display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 18px;border:1px solid #F8F3EB99;border-radius:999px;text-decoration:none;font-size:14px;letter-spacing:.12em;white-space:nowrap;transition:background .3s,color .3s}
+.back:hover{background:var(--paper);color:var(--herb)}
+
+.hero{padding:clamp(48px,8vw,96px) 0 clamp(32px,5vw,56px);text-align:center}
+.hero .latin{display:block;font-size:clamp(20px,2.4vw,26px);color:var(--umber);margin-bottom:6px}
+.hero h1{font-size:clamp(32px,4.6vw,52px);letter-spacing:.24em;color:var(--herb);padding-left:.24em}
+.hero p{max-width:34em;margin:18px auto 0;color:var(--ink-2);font-size:15.5px}
+
+.hero{padding-bottom:24px}.hero h1{letter-spacing:.16em;padding-left:.16em}
+.when{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;max-width:760px;margin:0 auto}
+.when button{font:inherit;color:var(--herb);background:var(--card);border:1px solid var(--rule);border-radius:4px;padding:14px 6px 12px;cursor:pointer;display:grid;gap:2px;justify-items:center;line-height:1.5;transition:background .3s,color .3s}
+.when b{font:300 25px/1.2 var(--latin);letter-spacing:.06em}.when span{font:500 17px var(--serif);letter-spacing:.12em}.when small{font-size:14px;color:var(--ink-2)}
+.when [aria-selected=true]{background:var(--herb);color:var(--paper);border-color:var(--herb)}.when [aria-selected=true] small{color:var(--wood-l)}
+.stage{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(20px,4vw,56px);margin-top:28px;align-items:start}
+.fig{position:sticky;top:92px;background:#FCF4E8;border:1px solid var(--rule);border-radius:4px;overflow:hidden}
+.view{background:url(img/yuanshu.webp) no-repeat #FCF4E8;width:100%}.view svg{display:block;width:100%;height:100%}
+.fig p{padding:12px 18px;border-top:1px solid var(--rule);font-size:14px;color:var(--ink-2);text-align:center;line-height:1.6}
+.say h2{font-size:clamp(25px,3vw,34px);letter-spacing:.1em;color:var(--herb)}.say .latin{font-size:21px;color:var(--umber);display:block}
+.say>p{margin-top:10px;color:var(--ink-2)}
+.steps{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:10px}
+.steps button{width:100%;text-align:left;font:inherit;color:inherit;background:var(--card);border:1px solid var(--rule);border-radius:4px;padding:15px 18px;cursor:pointer;display:grid;grid-template-columns:34px 1fr;gap:4px 12px;transition:border-color .3s,box-shadow .3s}
+.steps i{grid-row:span 2;font:300 24px/1.3 var(--latin);color:var(--umber)}.steps b{font:500 19px/1.5 var(--serif);letter-spacing:.08em;color:var(--herb)}.steps span{font-size:15.5px;line-height:1.75}
+.steps [aria-current=true]{border-color:var(--herb);box-shadow:inset 4px 0 0 var(--herb)}
+.steps .view{display:none}
+.ctl{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}.pill{font:inherit;font-size:15px;letter-spacing:.08em;min-height:46px;padding:0 22px;border-radius:999px;border:1px solid var(--herb);background:none;color:var(--herb);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}.pill.go{background:var(--herb);color:var(--paper)}
+.oil{display:grid;grid-template-columns:112px 1fr;gap:18px;align-items:center;margin-top:24px;padding-top:22px;border-top:1px solid var(--rule)}.oil img{width:112px;height:132px;object-fit:cover;border-radius:3px;display:block}.oil b{font:500 19px var(--serif);color:var(--herb);letter-spacing:.08em}.oil p{font-size:15px;line-height:1.75;color:var(--ink-2);margin-bottom:10px}
+.care{margin:clamp(40px,6vw,72px) 0;background:var(--card);border:1px solid var(--rule);border-radius:4px;padding:26px clamp(18px,4vw,40px)}.care h2{font-size:23px;letter-spacing:.12em;color:var(--herb)}.care ul{margin:10px 0 0;padding-left:1.2em;display:grid;gap:5px;font-size:15.5px;line-height:1.8}
+footer{border-top:1px solid var(--rule);padding:28px 0 48px;color:var(--ink-2);font-size:14px}footer .wrap{display:grid;gap:10px}
+.fl{stroke-dasharray:9 8;animation:fl .9s linear infinite}@keyframes fl{to{stroke-dashoffset:-17}}.pu{transform-box:fill-box;transform-origin:center;animation:pu 1.6s ease-out infinite}@keyframes pu{from{transform:scale(.6);opacity:.55}to{transform:scale(1.9);opacity:0}}.wv{animation:wv 1.8s ease-in-out infinite}@keyframes wv{0%,100%{opacity:.2}50%{opacity:1}}
+@media(max-width:800px){.bar .wrap{height:60px}.brand small{display:none}.brand b{font-size:17px;letter-spacing:.14em}.back{padding:0 14px;font-size:13px}.stage{grid-template-columns:1fr}.fig{display:none}
+ .steps [aria-current=true] .view{display:block;grid-column:1/-1;margin:10px 0 4px;border-radius:3px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header class="bar"><div class="wrap">
+ <a class="brand" href="index.html" data-home="index.html" aria-label="回首頁"><span class="seal" aria-hidden="true">植物<br>有解</span><b data-home-name>植物有解</b><small>PLANT ANSWER</small></a>
+ <a class="back" href="index.html" data-home="index.html"><span>← 回<span data-home-name>植物有解</span></span></a>
+</div></header>
+<main class="wrap">
+ <section class="hero"><span class="latin">Follow Yuan Shu</span><h1>元舒帶你做</h1><p>油抹在哪裡，手往哪裡推，怎麼慢慢聞。選一個時刻，跟著元舒做幾分鐘就好。</p></section>
+ <div class="when" role="tablist" aria-label="選一個時刻" id="when"></div>
+ <section class="stage" id="stage" role="tabpanel"><div class="fig"><div class="view" id="big"></div><p id="cap"></p></div><div class="say" id="say"></div></section>
+ <section class="care"><h2>開始之前</h2><ul><li>三款按摩油都以精製芝麻油為基底，對芝麻過敏的人請不要使用。</li><li>第一次使用，先抹一點在手腕內側，隔天沒有紅癢再用。</li><li>避開眼睛、黏膜、傷口與發炎的皮膚，也不可以喝。</li><li>懷孕、哺乳、嬰幼兒，或正在看診、用藥的人，請先問過醫師再使用。</li><li>按的時候舒服就好，覺得痛就停下來。</li></ul></section>
+</main>
+<footer><div class="wrap"><p>本產品為一般外用化粧品，不具醫療效能，無法取代專業醫療。頁面為按摩手法與香氣使用的生活分享，圖中標示為大致位置；若有身體不適，請諮詢專科醫師。古籍內容為養生文化分享，不代表產品具醫療效果。</p><p><a href="index.html" data-home="index.html">← 回<span data-home-name>植物有解</span></a></p></div></footer>
+<script>
+{
+// 圖 1536×1024。c 裁切框 [x,y,w,h]；a 推的方向；o 順時針畫圈 [cx,cy,r]；d 按抹點；w 香氣 [x,y,方向]
+const RF=[850,5,290,240],LF=[395,5,290,240];
+const M=[
+{id:'morning',t:'08:00',n:'早晨',oil:'yuanxi',on:'漢方元息香',img:'元息香_情境照_印章真元.jpg',h:'先替自己留一口好氣',en:'Morning',p:'起床後、出門前，或爬山運動的途中。',k:'主香是九年以上吉林高山野蔘根鬚，氣味沉、厚，帶一點土地的甜。香氣偏提振，睡前 4 小時內先不要用。',
+ s:[['前胸','抹一點在鎖骨下方，用掌心往兩側輕輕推開。',{c:[90,95,260,215],a:['M212 190Q190 194 166 206','M228 190Q250 194 274 206']}],
+  ['手腕內側','兩邊手腕各抹一點，順著往上推幾下，不要用力搓。',{c:[10,380,260,215],a:['M94 500Q96 455 106 412'],d:[[94,502]]}],
+  ['攏在鼻前','雙手攏在鼻前，慢慢深呼吸三到五次。',{c:RF,w:[1022,122,1]}]]},
+{id:'after-meal',t:'12:30',n:'飯後',oil:'guhe',on:'漢方穀合香',img:'穀合香_情境照_印章真元.jpg',h:'飯後，給自己五分鐘',en:'After lunch',p:'三餐後都可以，找張椅子坐下來做。',k:'主角是陳放多年的新會陳皮，柑皮的香圓而暖。腹部有傷口、發炎或剛動完手術，請避開。',
+ s:[['掌心搓熱','用滾珠在掌心滾幾下，雙手合起來搓熱。',{c:[10,420,420,347],d:[[92,540],[350,540]]}],
+  ['肚臍周圍','手貼著肚子，以肚臍為中心，順時針慢慢畫圓三到五分鐘。',{c:[90,290,260,215],o:[220,400,44]}],
+  ['兩側脅肋','手掌貼著身體兩側，由後往前輕輕推幾下。',{c:[90,220,260,215],a:['M152 350Q164 356 184 354','M288 350Q276 356 256 354']}],
+  ['聞聞掌心','停下來，聞一聞留在掌心的柑香。',{c:LF,w:[501,122,-1]}]]},
+{id:'night',t:'22:00',n:'睡前',oil:'yean',on:'漢方夜安香',img:'夜安香_情境照_已修正標籤.jpg',h:'讓今天慢慢停下來',en:'Night',p:'洗完澡、關掉大燈以後。',k:'主香是五味子，微酸微甘，香氣不吵，像一盞調暗的燈。',
+ s:[['耳後','指腹沾一點油，輕輕按在兩邊耳後。',{c:LF,d:[[610,121]]}],
+  ['頸部兩側','從耳後順著脖子往下，輕輕推到肩膀，不要用力壓。',{c:[480,60,220,182],a:['M606 128Q602 150 598 182']}],
+  ['手腕內側','兩邊手腕各抹一點。',{c:[10,380,260,215],d:[[94,502]]}],
+  ['腳底','坐在床邊，用拇指把油推在腳底，再穿上襪子。',{c:[470,850,210,174],a:['M618 978Q570 984 512 978']}],
+  ['慢慢呼吸','雙手罩住口鼻，慢慢深呼吸幾次，就去睡吧。',{c:RF,w:[1022,122,1]}]]}
+];
+const $=i=>document.getElementById(i),C='#A8463E';let m=0,s=0;
+const box=c=>`aspect-ratio:${c[2]}/${c[3]};background-size:${1536/c[2]*100}% ${1024/c[3]*100}%;background-position:${c[0]/(1536-c[2])*100}% ${c[1]/(1024-c[3])*100}%`;
+let uid=0;
+const draw=(v,t)=>{const id='ar'+uid++;const c=v.c,k=c[2]/260;let g='';const line=q=>`<path d="${q}" stroke="#fff" stroke-width="${9*k}" stroke-linecap="round" fill="none"/><path class="fl" d="${q}" stroke="${C}" stroke-width="${4.6*k}" stroke-linecap="round" fill="none" marker-end="url(#${id})"/>`;
+ (v.a||[]).forEach(q=>g+=line(q));if(v.o){const[a,b,q]=v.o;g+=line(`M${a-q*.5} ${b-q*.866}A${q} ${q} 0 1 1 ${a-q*.94} ${b-q*.34}`)}
+ (v.d||[]).forEach(([a,b])=>g+=`<circle class="pu" cx="${a}" cy="${b}" r="${11*k}" fill="${C}" opacity=".3"/><circle cx="${a}" cy="${b}" r="${5*k}" fill="${C}" stroke="#fff" stroke-width="${2*k}"/>`);
+ if(v.w){const[a,b,q]=v.w;g+=`<g transform="translate(${a} ${b}) scale(${q} 1)">${[0,1,2].map(i=>`<path class="wv" style="animation-delay:${i*.4}s" d="M${i*5} ${-14+i*13}q11 -8 22 0t22 0t22 0" stroke="${C}" stroke-width="3.4" stroke-linecap="round" fill="none"/>`).join('')}</g>`}
+ return `<svg viewBox="${c.join(' ')}" role="img" aria-label="元舒示範：${t}"><defs><marker id="${id}" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="3.4" markerHeight="3.4" orient="auto"><path d="M0 0L10 5L0 10Z" fill="${C}"/></marker></defs>${g}</svg>`};
+function show(){const x=M[m],y=x.s[s];
+ $('when').innerHTML=M.map((x,i)=>`<button role="tab" aria-selected="${i===m}" aria-controls="stage" data-m="${i}"><b>${x.t}</b><span>${x.n}</span><small>${x.on.slice(2)}</small></button>`).join('');
+ $('big').style=box(y[2].c);$('big').innerHTML=draw(y[2],y[0]);$('cap').textContent=`元舒示範：${y[0]}`+(/前胸|脅肋|肚臍/.test(y[0])?'。圖上隔著衣服只是標出位置，油要抹在皮膚上。':'');
+ $('say').innerHTML=`<span class="latin">${x.en}</span><h2>${x.h}</h2><p>${x.p}</p><ol class="steps">${x.s.map((y,i)=>`<li><button data-s="${i}" aria-current="${i===s}"><i>${i+1}</i><b>${y[0]}</b><span>${y[1]}</span>${i===s?`<div class="view" style="${box(y[2].c)}">${draw(y[2],y[0])}</div>`:''}</button></li>`).join('')}</ol>
+ <div class="ctl"><button class="pill go" data-n>${s<x.s.length-1?'下一步':'從頭再做一次'}</button></div>
+ <div class="oil"><img src="${x.img}" alt="${x.on}精華按摩油" loading="lazy" width="112" height="132"><div><b>${x.on}</b><p>${x.k}</p><a class="pill" href="index.html#${x.oil}">看${x.on.slice(2)}</a></div></div>`}
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+ if(d.m){m=+d.m;s=0;try{history.replaceState(null,'','#'+M[m].id)}catch(e){}show();document.querySelector(`[data-m="${m}"]`).focus({preventScroll:true})}
+ else if(d.s){s=+d.s;show();document.querySelector(`[data-s="${s}"]`).focus({preventScroll:true})}
+ else if('n'in d){s=(s+1)%M[m].s.length;show();document.querySelector(`[data-s="${s}"]`).scrollIntoView({block:'center',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}});
+const go=()=>{const i=M.findIndex(x=>'#'+x.id===location.hash);if(i>=0){m=i;s=0}show()};addEventListener('hashchange',go);go();
+}
+</script>
+<script src="home.js?v=3"></script>
+</body>
+</html>
