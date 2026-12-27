@@ -665,16 +665,16 @@ fieldset.opt legend{font-family:var(--serif);font-size:15px;letter-spacing:.1em;
 </style>
 
 <style>
-/* 選單有八項：獨立成一排，手機排成兩排各四個 */
+/* 選單有九項：獨立成一排，手機和平板排成兩排，上五下四 */
 @media (min-width:561px){.bar .wrap{height:auto;flex-wrap:wrap;padding-block:8px 4px;row-gap:0}.bar nav.tabs{order:3;width:100%;justify-content:center;flex-wrap:wrap}}
-@media (min-width:561px) and (max-width:900px){.bar nav.tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px 8px}.bar nav.tabs a{justify-content:center}}
-@media (max-width:560px){.bar nav.tabs{grid-template-columns:repeat(4,minmax(0,1fr));gap:6px 4px;font-size:14px}.bar nav.tabs a{font-size:clamp(12px,3.6vw,14px);min-height:38px}}
+@media (min-width:561px) and (max-width:1080px){.bar nav.tabs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px 8px}.bar nav.tabs a{justify-content:center}}
+@media (max-width:560px){.bar nav.tabs{grid-template-columns:1fr 1fr 1fr 1.22fr 1fr;gap:6px 4px;font-size:14px}.bar nav.tabs a{font-size:clamp(10px,3.15vw,14px);min-height:38px}}
 .finder,.blk{scroll-margin-top:calc(160px + env(safe-area-inset-top,0px))}
 </style>
 <header class="bar">
   <div class="wrap">
     <a class="brand" href="#singles" aria-label="真元草本｜植物有解 首頁"><span class="seal" aria-hidden="true">植物<br>有解</span><b class="duo"><span>真元草本<i aria-hidden="true">｜</i></span><span>植物有解</span></b><small>PLANT ANSWER</small></a>
-    <nav class="tabs" aria-label="商品分類"><a href="#singles" data-tab="single">單方精油</a><a href="#top" data-tab="blend">複方精油</a><a href="bencao.html">本草有情</a><a href="jieqi.html">二十四節氣</a><a href="xuetang.html">中醫教室</a><a href="erxue/">耳穴有解</a><a href="jingyou.html">我的精油</a><a href="zhengzhuang.html">症狀搜尋</a></nav>
+    <nav class="tabs" aria-label="商品分類"><a href="#singles" data-tab="single">單方精油</a><a href="#top" data-tab="blend">複方精油</a><a href="bencao.html">本草有情</a><a href="jieqi.html">二十四節氣</a><a href="xuetang.html">中醫教室</a><a href="erxue/">耳穴有解</a><a href="jingyou.html">我的精油</a><a href="bj.html">BJ精油</a><a href="zhengzhuang.html">症狀搜尋</a></nav>
     <a class="userbtn" href="#account" id="userBtn" aria-label="會員"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="3.8" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M4.5 20c1.2-3.8 4-5.6 7.5-5.6s6.3 1.8 7.5 5.6" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg><span class="ut" id="userTxt">會員</span></a>
     <button class="cartbtn" id="openCart" type="button" aria-label="購物車"><span class="ct">購物車</span><svg class="bag" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1 12H6z" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8" fill="none" stroke="currentColor" stroke-width="1.2"/></svg> <span class="num" id="cartN">0</span></button>
   </div>
